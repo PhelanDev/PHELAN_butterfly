@@ -65,7 +65,7 @@ Toàn bộ dự án có **12 bản firmware** chia làm 6 nhánh tính năng, m�
 
 Thư mục [`pcb_v5_pro/`](pcb_v5_pro/README.md) chứa thiết kế PCB 4 lớp (`18.00 x 22.50 x 1.20 mm`) dùng chip rời `ESP32-C3FH4`, Buck `6.0 V 3 A` (`TPS54302`), LDO `3.3 V`, cổng USB-C đứng, 2 jump servo đối xứng và pad hàn LED cánh tích hợp khớp trực tiếp thân 3D `thanV3`:
 
-- [Tổng quan & ánh xạ phần cứng (`pcb_v5_pro/README.md`)](pcb_v5_pro/README.md) · [Trình xem HTML trực quan (`pcb_v5_pro/index.html`)](pcb_v5_pro/index.html)
+- [Tổng quan & ánh xạ phần cứng (`pcb_v5_pro/README.md`)](pcb_v5_pro/README.md)
 - [Sơ đồ nguyên lý vector (`machbuom_schematic.pdf`)](pcb_v5_pro/visuals/machbuom_schematic.pdf) · [Gói Gerber JLCPCB (`Gerber_machbuom_v5_JLCPCB.zip`)](pcb_v5_pro/manufacturing/Gerber_machbuom_v5_JLCPCB.zip)
 - [Bảng linh kiện BOM (`BOM_machbuom.md`)](pcb_v5_pro/docs/BOM_machbuom.md) · [Hướng dẫn đặt mạch & SMT (`HUONG_DAN_SAN_XUAT.md`)](pcb_v5_pro/docs/HUONG_DAN_SAN_XUAT.md)
 

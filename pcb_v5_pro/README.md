@@ -26,7 +26,6 @@ Mạch điều khiển bay siêu gọn thiết kế khớp cơ khí cho khoang c
 
 | Tệp / Thư mục | Mô tả |
 |---|---|
-| [`index.html`](index.html) | Trình xem tổng quan phần cứng v5.0 PRO, render 3D và BOM trực quan |
 | [`manufacturing/Gerber_machbuom_v5_JLCPCB.zip`](manufacturing/Gerber_machbuom_v5_JLCPCB.zip) | Gói Gerber 4 lớp RS-274X + file khoan Excellon chuẩn gửi xưởng JLCPCB |
 | [`manufacturing/BOM_JLCPCB_v5.csv`](manufacturing/BOM_JLCPCB_v5.csv) | Danh mục `44` linh kiện SMT chia làm `28` dòng đặt hàng kèm mã LCSC |
 | [`manufacturing/CPL_JLCPCB_v5.csv`](manufacturing/CPL_JLCPCB_v5.csv) | Tọa độ gắp linh kiện Pick and Place cho cả 2 mặt `Top` và `Bottom` |

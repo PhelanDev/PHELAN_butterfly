@@ -65,7 +65,7 @@ The repository provides **12 ready-to-flash firmware options** categorized into 
 
 The [`pcb_v5_pro/`](pcb_v5_pro/README.md) directory holds the production-ready 4-layer PCB (`18.00 x 22.50 x 1.20 mm`) built around `ESP32-C3FH4`, a `6.0 V 3 A` buck regulator (`TPS54302`), `3.3 V` LDO, upright USB-C, dual symmetric servo headers, and integrated wing LED driver pads sized for the `thanV3` shell:
 
-- [Hardware Overview & Pin Mapping (`pcb_v5_pro/README.md`)](pcb_v5_pro/README.md) · [Interactive Viewer (`pcb_v5_pro/index.html`)](pcb_v5_pro/index.html)
+- [Hardware Overview & Pin Mapping (`pcb_v5_pro/README.md`)](pcb_v5_pro/README.md)
 - [Vector Schematic (`machbuom_schematic.pdf`)](pcb_v5_pro/visuals/machbuom_schematic.pdf) · [JLCPCB Gerber Package (`Gerber_machbuom_v5_JLCPCB.zip`)](pcb_v5_pro/manufacturing/Gerber_machbuom_v5_JLCPCB.zip)
 - [Bill of Materials (`BOM_machbuom.md`)](pcb_v5_pro/docs/BOM_machbuom.md) · [Fabrication & SMT Guide (`HUONG_DAN_SAN_XUAT.md`)](pcb_v5_pro/docs/HUONG_DAN_SAN_XUAT.md)
 
