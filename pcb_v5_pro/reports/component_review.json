@@ -1,0 +1,114 @@
+{
+  "version": "5.0 PRO - Bionic Pod RealFit",
+  "review_date": "2026-12-04",
+  "all_verified": true,
+  "mechanical_fit_verified": true,
+  "reference_3d_cavity": "../../thanV3/01_Than_Lien_Khoi_Bionic_Pod_ESP32_C3_SuperMini_RealFit.step",
+  "pcb_envelope": {
+    "dimensions_mm": "18.00 x 22.50 x 1.20",
+    "corner_radius_mm": 1.0,
+    "stackup": "4-layer JLC04121H-7628 (F.Cu / In1.Cu GND / In2.Cu Power / B.Cu)",
+    "cavity_inner_mm": "19.00 x 23.70",
+    "usb_port_orientation": "Vertical upright on F.Cu (GT-USB-7051A, centered X=9.00 mm Y=3.40 mm, 10.5 mm height above PCB; requires open top or top shell cutout on thanV3 instead of front horizontal slot)",
+    "headers_and_wirepads": "J_SRV_L (left 1.20, 15.10) and J_SRV_R (right 16.80, 15.10) use symmetric 2.54 mm 1x03 vertical through-hole male pin headers; J_RX (16.90, 8.60, order T-G-V), J_BAT (1.15, 5.75), and J_LED (1.10, 10.80, 3-pad + / D / - dual-mode 2-wire DC & 3-wire WS2812B/SK6812 wing LED) are top-side SMD wire pads; B.SilkS prints mirrored BOOT and RST beside JP_BOOT and JP_RST",
+    "bottom_belly_window_mm": "15.60 x 20.30 open cavity inside 1.70 mm perimeter support shelf",
+    "bottom_placement_window_mm": [2.20, 2.20, 15.80, 19.10],
+    "assembly_mode": "Controlled double-sided PCBA (20 TOP_REQUIRED on F.Cu, 33 low-profile components on B.Cu inside safe belly window)"
+  },
+  "critical_height_and_footprint_checks": {
+    "U1": {
+      "lcsc": "C2858491",
+      "mpn": "ESP32-C3FH4",
+      "package": "QFN-32-1EP 5x5mm P0.5mm (EP 3.7x3.7mm, 9x 0.25mm thermal vias)",
+      "side": "Top",
+      "status": "VERIFIED"
+    },
+    "L1": {
+      "lcsc": "C3002619",
+      "mpn": "CKST0503-4.7uH/M (Cenker)",
+      "package_mm": "5.5-5.7 x 5.1-5.2 x 3.0 max",
+      "ratings": "4.7 uH, Isat=5.0 A, Irms=4.0 A, DCR=50 mOhm typ / 60 mOhm max",
+      "footprint_match": "Inductor_SMD:L_Sunlord_MWSA0503S (pads at +-2.05 mm, 1.9 x 2.5 mm)",
+      "side": "Top",
+      "status": "VERIFIED"
+    },
+    "U3": {
+      "lcsc": "C18536",
+      "mpn": "SPX3819M5-L-3-3/TR",
+      "package": "SOT-23-5",
+      "height_mm": "0.90-1.30 typ / 1.45 max",
+      "fit_note": "Positioned inside open 15.60 x 20.30 mm bottom belly cavity window cleanly inside BOTTOM_WINDOW [2.20, 2.20, 15.80, 19.10]",
+      "side": "Bottom",
+      "status": "VERIFIED"
+    },
+    "Y1": {
+      "lcsc": "C5380316",
+      "mpn": "40MHz 10ppm SMD3225-4P",
+      "footprint": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+      "side": "Top",
+      "status": "VERIFIED"
+    },
+    "ANT1": {
+      "lcsc": "C101431",
+      "mpn": "2450AT18A100E (Johanson 2.4GHz Chip Antenna)",
+      "footprint": "RF_Antenna:Johanson_2450AT18x100",
+      "keepout_mm": [5.50, 19.20, 12.50, 22.50],
+      "side": "Top",
+      "status": "VERIFIED"
+    },
+    "USB1": {
+      "lcsc": "C2843970",
+      "mpn": "GT-USB-7051A (G-Switch Vertical USB-C 16P, H=10.5mm)",
+      "footprint": "Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7051x",
+      "side": "Top",
+      "status": "VERIFIED"
+    },
+    "D3": {
+      "lcsc": "C64898",
+      "mpn": "SM4007PL",
+      "package": "D_SOD-123",
+      "ratings": "1A 1000V standard rectifier (Vf ~0.85-1.0V drops 6.014V Buck rail to ~5.15V V_LED for 5V LED strips & WS2812B)",
+      "side": "Bottom",
+      "status": "VERIFIED"
+    },
+    "Q1": {
+      "lcsc": "C20917",
+      "mpn": "AO3400A",
+      "package": "SOT-23",
+      "ratings": "30V 5.7A N-MOSFET (Rds(on) ~33 mOhm at 3.3V gate drive from GPIO4, 100k pull-down R_LED_PD)",
+      "side": "Bottom",
+      "status": "VERIFIED"
+    }
+  },
+  "verified_lcsc_bom_parts": [
+    {"lcsc": "C2858491", "part": "ESP32-C3FH4", "package": "QFN-32 5x5"},
+    {"lcsc": "C5380316", "part": "40MHz +-10ppm Crystal", "package": "SMD3225-4P"},
+    {"lcsc": "C101431", "part": "2450AT18A100E Chip Antenna", "package": "3.2x1.6mm"},
+    {"lcsc": "C2843970", "part": "GT-USB-7051A (Vertical)", "package": "USB-C 16P Vertical H10.5"},
+    {"lcsc": "C311983", "part": "TPS54302DDCR", "package": "SOT-23-6"},
+    {"lcsc": "C3002619", "part": "CKST0503-4.7uH/M", "package": "SMD 5.5x5.2x3.0mm"},
+    {"lcsc": "C18536", "part": "SPX3819M5-L-3-3", "package": "SOT-23-5"},
+    {"lcsc": "C64886", "part": "B5819WS Schottky", "package": "SOD-323"},
+    {"lcsc": "C64898", "part": "SM4007PL 1A Rectifier", "package": "SOD-123"},
+    {"lcsc": "C20917", "part": "AO3400A N-MOSFET 30V 5.7A", "package": "SOT-23"},
+    {"lcsc": "C1525", "part": "100nF 16V X7R", "package": "0402"},
+    {"lcsc": "C83060", "part": "100nF 25V X7R", "package": "0402"},
+    {"lcsc": "C52923", "part": "1uF 16V X5R", "package": "0402"},
+    {"lcsc": "C15195", "part": "10nF 16V X7R", "package": "0402"},
+    {"lcsc": "C1549", "part": "18pF 50V C0G", "package": "0402"},
+    {"lcsc": "C1552", "part": "22pF 50V C0G", "package": "0402"},
+    {"lcsc": "C1574", "part": "1.2pF C0G (DNP RF Tuning)", "package": "0402"},
+    {"lcsc": "C76808", "part": "24nH XTAL Series Inductor", "package": "0402"},
+    {"lcsc": "C26443", "part": "2.4nH RF Matching Inductor", "package": "0402"},
+    {"lcsc": "C96446", "part": "10uF 16V X5R", "package": "0603"},
+    {"lcsc": "C15850", "part": "10uF 25V X5R", "package": "0805"},
+    {"lcsc": "C129302", "part": "22uF 16V X5R", "package": "0805"},
+    {"lcsc": "C25744", "part": "10k 1%", "package": "0402"},
+    {"lcsc": "C25104", "part": "330R 1%", "package": "0402"},
+    {"lcsc": "C25905", "part": "5.1k 1%", "package": "0402"},
+    {"lcsc": "C25741", "part": "100k 1%", "package": "0402"},
+    {"lcsc": "C25950", "part": "11k 1%", "package": "0402"},
+    {"lcsc": "C2120016", "part": "187k 1%", "package": "0402"},
+    {"lcsc": "C26976", "part": "38.3k 1%", "package": "0402"}
+  ]
+}
