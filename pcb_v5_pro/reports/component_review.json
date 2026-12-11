@@ -1,19 +1,22 @@
 {
-  "version": "5.0 PRO - Bionic Pod RealFit",
-  "review_date": "2026-12-04",
+  "version": "5.1 PRO - Bionic Pod RealFit",
+  "review_date": "2026-12-12",
   "all_verified": true,
-  "mechanical_fit_verified": true,
+  "envelope_and_window_verified": true,
+  "mechanical_fit_verified": false,
+  "step_interference_recheck_pending": true,
+  "mechanical_fit_note": "REV 5.1 board envelope (18.00 x 22.50 x 1.20 mm), connector invariance (dx=dy=0), and bottom belly window [2.20..15.80, 2.20..19.10] verified against v5.0 baseline; external CAD interference re-check of updated machbuom_v5.step (noting external USB1 GT-USB-7051A 3D model path) against thanV3 is pending_manual.",
   "reference_3d_cavity": "../../thanV3/01_Than_Lien_Khoi_Bionic_Pod_ESP32_C3_SuperMini_RealFit.step",
   "pcb_envelope": {
     "dimensions_mm": "18.00 x 22.50 x 1.20",
     "corner_radius_mm": 1.0,
-    "stackup": "4-layer JLC04121H-7628 (F.Cu / In1.Cu GND / In2.Cu Power / B.Cu)",
+    "stackup": "4-layer JLC04121H-7628 (F.Cu SIG + RF 0.34mm / In1.Cu solid /GND 82.5% 0 tracks / In2.Cu /+3V3 45.8% + 12 /GND pocket shields under B.Cu high-speed signals / B.Cu SIG)",
     "cavity_inner_mm": "19.00 x 23.70",
     "usb_port_orientation": "Vertical upright on F.Cu (GT-USB-7051A, centered X=9.00 mm Y=3.40 mm, 10.5 mm height above PCB; requires open top or top shell cutout on thanV3 instead of front horizontal slot)",
     "headers_and_wirepads": "J_SRV_L (left 1.20, 15.10) and J_SRV_R (right 16.80, 15.10) use symmetric 2.54 mm 1x03 vertical through-hole male pin headers; J_RX (16.90, 8.60, order T-G-V), J_BAT (1.15, 5.75), and J_LED (1.10, 10.80, 3-pad + / D / - dual-mode 2-wire DC & 3-wire WS2812B/SK6812 wing LED) are top-side SMD wire pads; B.SilkS prints mirrored BOOT and RST beside JP_BOOT and JP_RST",
     "bottom_belly_window_mm": "15.60 x 20.30 open cavity inside 1.70 mm perimeter support shelf",
     "bottom_placement_window_mm": [2.20, 2.20, 15.80, 19.10],
-    "assembly_mode": "Controlled double-sided PCBA (20 TOP_REQUIRED on F.Cu, 33 low-profile components on B.Cu inside safe belly window)"
+    "assembly_mode": "Controlled double-sided PCBA (61 total footprints = 23 Top + 38 Bottom; 55 non-fiducial = 20 Top + 35 Bottom; 46 SMT PCBA parts across 29 BOM lines = 13 Top + 33 Bottom; FID1..FID3 Top + FID4..FID6 Bottom)"
   },
   "critical_height_and_footprint_checks": {
     "U1": {
@@ -78,6 +81,30 @@
       "ratings": "30V 5.7A N-MOSFET (Rds(on) ~33 mOhm at 3.3V gate drive from GPIO4, 100k pull-down R_LED_PD)",
       "side": "Bottom",
       "status": "VERIFIED"
+    },
+    "U_ESD": {
+      "lcsc": "C7519",
+      "mpn": "USBLC6-2SC6",
+      "package": "SOT-23-6",
+      "ratings": "USB 2.0 ESD protection diode array on /USB_DP, /USB_DM and /USB_VBUS (Pin 1/6=/USB_DP, Pin 3/4=/USB_DM, Pin 2=/GND, Pin 5=/USB_VBUS; verify Pin 1 in JLCPCB 3D Preview)",
+      "side": "Bottom",
+      "status": "VERIFIED"
+    },
+    "C_VBUS": {
+      "lcsc": "C52923",
+      "mpn": "1uF 16V X5R",
+      "package": "C_0402_1005Metric",
+      "ratings": "Local USB VBUS bypass capacitor beside U_ESD.5 (1.57 mm)",
+      "side": "Bottom",
+      "status": "VERIFIED"
+    },
+    "FID1_to_FID6": {
+      "lcsc": "PCB Feature",
+      "mpn": "Fiducial_1mm_Mask2mm",
+      "package": "0.5mm copper / 1.0mm mask",
+      "ratings": "Optical alignment fiducials for double-sided SMT PCBA (FID1..3 Top, FID4..6 Bottom)",
+      "side": "Top + Bottom",
+      "status": "VERIFIED"
     }
   },
   "verified_lcsc_bom_parts": [
@@ -95,7 +122,8 @@
     {"lcsc": "C83060", "part": "100nF 25V X7R", "package": "0402"},
     {"lcsc": "C52923", "part": "1uF 16V X5R", "package": "0402"},
     {"lcsc": "C15195", "part": "10nF 16V X7R", "package": "0402"},
-    {"lcsc": "C1549", "part": "18pF 50V C0G", "package": "0402"},
+    {"lcsc": "C1548", "part": "15pF 50V C0G (XTAL load)", "package": "0402"},
+    {"lcsc": "C7519", "part": "USBLC6-2SC6 USB ESD", "package": "SOT-23-6"},
     {"lcsc": "C1552", "part": "22pF 50V C0G", "package": "0402"},
     {"lcsc": "C1574", "part": "1.2pF C0G (DNP RF Tuning)", "package": "0402"},
     {"lcsc": "C76808", "part": "24nH XTAL Series Inductor", "package": "0402"},

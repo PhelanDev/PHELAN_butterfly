@@ -214,10 +214,12 @@
       "track_widths": [
         0.127,
         0.15,
-        0.27,
-        0.3,
-        0.6,
-        1.0
+        0.18,
+        0.25,
+        0.34,
+        0.5,
+        0.8,
+        1.2
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -691,7 +693,7 @@
   "text_variables": {
     "ASSEMBLY": "DOUBLE-SIDED (B.Cu <= 1.1mm IN BOTTOM WINDOW)",
     "RELEASE": "ENGINEERING DRAFT",
-    "REV": "5.0"
+    "REV": "5.1"
   },
   "tuning_profiles": {
     "meta": {

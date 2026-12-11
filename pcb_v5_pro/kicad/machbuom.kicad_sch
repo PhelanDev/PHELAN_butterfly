@@ -1,6 +1,6 @@
 (kicad_sch (version 20260101) (generator "eeschema") (uuid 4d3fb62d-469e-576f-b12b-68e6ab0c1e21)
 (paper "A3") (title_block (title "PHELAN BUTTERFLY v5.0 PRO - BIONIC POD REALFIT")
-(date "2026-12-04") (rev "5.0") (company "PhelanDev")
+(date "2026-12-08") (rev "5.1") (company "PhelanDev")
 (comment 1 "18 x 22.5 mm / 4 layers / 1.2 mm / Double-sided, bottom <= 1.1 mm")
 (comment 2 "Engineering draft; release only after independent checks"))
 (lib_symbols (symbol "Connector:USB_C_Receptacle_USB2.0_16P"
@@ -4098,7 +4098,471 @@
 			)
 		)
 		(embedded_fonts no)
-	))
+	)
+		(symbol "Power_Protection:USBLC6-2SC6"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0.635 5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "USBLC6-2SC6"
+				(at 0.635 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+				(at 1.27 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
+				(at 1.27 -8.255 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "usb ethernet video"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "USBLC6-2SC6_0_0"
+				(circle
+					(center -1.524 0)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -0.508 2.032)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -0.508 -4.572)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0.508 2.032)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0.508 -4.572)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.524 -2.54)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "USBLC6-2SC6_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 0.508) (xy -1.016 0.508) (xy -1.524 1.524) (xy -2.032 0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -3.048) (xy -1.016 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 1.524) (xy -2.032 1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 -4.064) (xy -2.032 -4.064) (xy -1.524 -3.048) (xy -1.016 -4.064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -1.143) (xy -0.508 -0.762) (xy 0.508 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy -0.508 2.032) (xy 0.508 2.032) (xy 0 1.524) (xy 0 -4.064) (xy -0.508 -4.572) (xy 0.508 -4.572)
+						(xy 0 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 -1.778) (xy -0.508 -1.778) (xy 0 -0.762) (xy 0.508 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 1.524) (xy 2.032 1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -3.048) (xy 2.032 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 0.508) (xy 1.016 0.508) (xy 1.524 1.524) (xy 2.032 0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 -4.064) (xy 1.016 -4.064) (xy 1.524 -3.048) (xy 2.032 -4.064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "USBLC6-2SC6_1_1"
+				(rectangle
+					(start -2.54 2.794)
+					(end 2.54 -5.334)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 2.032) (xy -1.524 2.032) (xy -1.524 -4.572) (xy -0.508 -4.572)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 -4.572) (xy 1.524 -4.572) (xy 1.524 2.032) (xy 0.508 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "I/O1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 2.54)
+					(name "I/O2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "I/O2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "I/O1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
 (rectangle (start 15.2400 24.1300) (end 157.4800 104.1400) (stroke (width 0.30) (type dash) (color 30 64 130 1)) (fill (type none)) (uuid 3e0fc5ae-5a03-5b0c-a07e-bd89c5150d12))
 (rectangle (start 15.2400 107.9500) (end 157.4800 198.1200) (stroke (width 0.30) (type dash) (color 155 80 10 1)) (fill (type none)) (uuid e6edbdcf-a8fc-50ef-9b24-8f39cd65e4f1))
 (rectangle (start 15.2400 201.9300) (end 157.4800 281.9400) (stroke (width 0.30) (type dash) (color 20 110 60 1)) (fill (type none)) (uuid 34f1caa7-36ff-599d-9d80-9da082dca1cf))
@@ -4118,6 +4582,8 @@
 (property "Value" "BAT + -" (at 25.4000 46.9900 0) (effects (font (size 0.95 0.95))))
 (property "Footprint" "machbuom:WirePad_1x2_P2.54mm_SMD" (at 25.4000 50.8000 0) (hide yes) (effects (font (size 0.95 0.95))))
 (property "LCSC" "" (at 25.4000 50.8000 0) (hide yes) (effects (font (size 0.95 0.95))))
+(property "MPN" "WirePad_1x2_P2.54mm" (at 25.4000 50.8000 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "2S LiPo Battery Solder Pad" (at 25.4000 50.8000 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid abe22dfb-c41e-5470-8053-6e0b214f55e1))
 (pin "2" (uuid c9454046-405e-5097-9ff1-f39deb27ab75))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "J_BAT") (unit 1)))))
@@ -4134,6 +4600,8 @@
 (property "Value" "GT-USB-7051A" (at 85.0900 41.9100 0) (effects (font (size 0.95 0.95))))
 (property "Footprint" "Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7051x" (at 85.0900 66.0400 0) (hide yes) (effects (font (size 0.95 0.95))))
 (property "LCSC" "C2843970" (at 85.0900 66.0400 0) (hide yes) (effects (font (size 0.95 0.95))))
+(property "MPN" "GT-USB-7051A" (at 85.0900 66.0400 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "Vertical USB-C 16P Receptacle H=10.5mm" (at 85.0900 66.0400 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "A1" (uuid 8456c617-2b24-541b-b3d5-d8ec71311e3b))
 (pin "A4" (uuid 77705634-a464-5692-9de4-cdcf7a8bbc4b))
 (pin "A5" (uuid 689fd32d-f016-555a-aea7-81986e7cdc5c))
@@ -4160,6 +4628,8 @@
 (property "Value" "5.1k 1%" (at 144.3400 68.4600 0) (effects (font (size 0.95 0.95)) (justify left)))
 (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 142.2400 67.3100 0) (hide yes) (effects (font (size 0.95 0.95)) (justify left)))
 (property "LCSC" "C25905" (at 142.2400 67.3100 0) (hide yes) (effects (font (size 0.95 0.95)) (justify left)))
+(property "MPN" "0402WGF5101TCE" (at 142.2400 67.3100 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "5.1k 1% 0402 Resistor" (at 142.2400 67.3100 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid e859c5d8-17be-5b9b-991f-4549cf9c5f93))
 (pin "2" (uuid 3b463868-bb7c-5814-bd31-6366eca0ad7b))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "R1") (unit 1)))))
@@ -4172,6 +4642,8 @@
 (property "Value" "5.1k 1%" (at 129.1000 68.4600 0) (effects (font (size 0.95 0.95)) (justify left)))
 (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 127.0000 67.3100 0) (hide yes) (effects (font (size 0.95 0.95)) (justify left)))
 (property "LCSC" "C25905" (at 127.0000 67.3100 0) (hide yes) (effects (font (size 0.95 0.95)) (justify left)))
+(property "MPN" "0402WGF5101TCE" (at 127.0000 67.3100 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "5.1k 1% 0402 Resistor" (at 127.0000 67.3100 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid fce76bc2-410b-57e8-a9d8-9921902a7d3e))
 (pin "2" (uuid 01ae9f54-6133-5a24-8758-465b0ffdeb62))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "R2") (unit 1)))))
@@ -4198,6 +4670,8 @@
 (property "Value" "10uF 25V" (at 23.6900 156.0900 0) (effects (font (size 0.85 0.85)) (justify left)))
 (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 21.5900 154.9400 0) (hide yes) (effects (font (size 0.85 0.85)) (justify left)))
 (property "LCSC" "C15850" (at 21.5900 154.9400 0) (hide yes) (effects (font (size 0.85 0.85)) (justify left)))
+(property "MPN" "CL21A106KAYNNNE" (at 21.5900 154.9400 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "10uF 25V X5R 0805 MLCC" (at 21.5900 154.9400 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 7e39d582-7217-52dc-ae2c-b3fd8ab9bbdb))
 (pin "2" (uuid 50e8cd82-3fd4-5ad4-9e8c-baf6efa10e53))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_BUCK_IN1") (unit 1)))))
@@ -4207,6 +4681,8 @@
 (property "Value" "100nF 25V" (at 35.1200 156.0900 0) (effects (font (size 0.85 0.85)) (justify left)))
 (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 33.0200 154.9400 0) (hide yes) (effects (font (size 0.85 0.85)) (justify left)))
 (property "LCSC" "C83060" (at 33.0200 154.9400 0) (hide yes) (effects (font (size 0.85 0.85)) (justify left)))
+(property "MPN" "0402B104K250NT" (at 33.0200 154.9400 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "100nF 25V X7R 0402 MLCC" (at 33.0200 154.9400 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 670b0f21-855d-5648-b55d-c8bbd88b550c))
 (pin "2" (uuid 5bfdc3af-cf7a-599c-867d-4f643048a773))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_BUCK_IN2") (unit 1)))))
@@ -4216,6 +4692,8 @@
 (property "Value" "187k 1%" (at 42.4000 145.9300 0) (effects (font (size 0.85 0.85)) (justify right)))
 (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 44.4500 144.7800 0) (hide yes) (effects (font (size 0.85 0.85)) (justify right)))
 (property "LCSC" "C2120016" (at 44.4500 144.7800 0) (hide yes) (effects (font (size 0.85 0.85)) (justify right)))
+(property "MPN" "0402WGF1873TCE" (at 44.4500 144.7800 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "187k 1% 0402 Resistor" (at 44.4500 144.7800 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 4d857b91-5a2c-5de5-b5e2-10e585ea4163))
 (pin "2" (uuid 21b84baa-4082-519d-b813-2bc94da3eaf7))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "R_BUCK_EN") (unit 1)))))
@@ -4225,6 +4703,8 @@
 (property "Value" "38.3k 1%" (at 42.4000 170.0600 0) (effects (font (size 0.85 0.85)) (justify right)))
 (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 44.4500 168.9100 0) (hide yes) (effects (font (size 0.85 0.85)) (justify right)))
 (property "LCSC" "C26976" (at 44.4500 168.9100 0) (hide yes) (effects (font (size 0.85 0.85)) (justify right)))
+(property "MPN" "0402WGF3832TCE" (at 44.4500 168.9100 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "38.3k 1% 0402 Resistor" (at 44.4500 168.9100 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid e30b72e0-3f25-5c73-8dd8-b5300b1b36a4))
 (pin "2" (uuid cd227308-a178-51e8-a8e5-7ec24b91884d))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "R_EN_PD") (unit 1)))))
@@ -4234,6 +4714,8 @@
 (property "Value" "TPS54302DDCR" (at 63.5000 146.4000 0) (effects (font (size 0.95 0.95))))
 (property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 63.5000 154.9400 0) (hide yes) (effects (font (size 0.95 0.95))))
 (property "LCSC" "C311983" (at 63.5000 154.9400 0) (hide yes) (effects (font (size 0.95 0.95))))
+(property "MPN" "TPS54302DDCR" (at 63.5000 154.9400 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "28V 3A 400kHz Synchronous Buck Converter SOT-23-6" (at 63.5000 154.9400 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 64583c21-78bc-5191-8508-882d1de38bb3))
 (pin "2" (uuid 9044015a-5ec1-54fc-912a-af4f72ab46d1))
 (pin "3" (uuid 87c4661c-bce5-5a15-b93c-0756c807da10))
@@ -4247,6 +4729,8 @@
 (property "Value" "100nF 16V" (at 81.2800 144.3000 90) (effects (font (size 0.85 0.85))))
 (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 81.2800 140.9700 0) (hide yes) (effects (font (size 0.85 0.85))))
 (property "LCSC" "C1525" (at 81.2800 140.9700 0) (hide yes) (effects (font (size 0.85 0.85))))
+(property "MPN" "CL05B104KO5NNNC" (at 81.2800 140.9700 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "100nF 16V X7R 0402 MLCC" (at 81.2800 140.9700 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 4603c7df-75d0-54ac-881e-b2cd78751ffc))
 (pin "2" (uuid 3b271352-f239-5862-816f-69ff18c66614))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_BOOT") (unit 1)))))
@@ -4256,6 +4740,8 @@
 (property "Value" "4.7uH 5A" (at 92.7100 158.5000 90) (effects (font (size 0.88 0.88))))
 (property "Footprint" "Inductor_SMD:L_Sunlord_MWSA0503S" (at 92.7100 154.9400 0) (hide yes) (effects (font (size 0.88 0.88))))
 (property "LCSC" "C3002619" (at 92.7100 154.9400 0) (hide yes) (effects (font (size 0.88 0.88))))
+(property "MPN" "CKST0503-4.7uH/M" (at 92.7100 154.9400 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "Shielded molded metal alloy power inductor 4.7uH 5A" (at 92.7100 154.9400 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid e157afdc-c0f9-597d-8792-7a31e2b86428))
 (pin "2" (uuid 97958bfc-6337-5a38-98dc-4c33c1edc392))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "L1") (unit 1)))))
@@ -4265,6 +4751,8 @@
 (property "Value" "100k 1%" (at 106.2400 145.9300 0) (effects (font (size 0.85 0.85)) (justify left)))
 (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 104.1400 144.7800 0) (hide yes) (effects (font (size 0.85 0.85)) (justify left)))
 (property "LCSC" "C25741" (at 104.1400 144.7800 0) (hide yes) (effects (font (size 0.85 0.85)) (justify left)))
+(property "MPN" "0402WGF1003TCE" (at 104.1400 144.7800 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "100k 1% 0402 Resistor" (at 104.1400 144.7800 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 7c1e25a0-fa34-5fd2-aa6d-947cadec34b6))
 (pin "2" (uuid 40f096d4-4d90-5549-9342-0295f2473a15))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "R_FB1") (unit 1)))))
@@ -4274,6 +4762,8 @@
 (property "Value" "22pF C0G" (at 116.4000 145.9300 0) (effects (font (size 0.85 0.85)) (justify left)))
 (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 114.3000 144.7800 0) (hide yes) (effects (font (size 0.85 0.85)) (justify left)))
 (property "LCSC" "C1552" (at 114.3000 144.7800 0) (hide yes) (effects (font (size 0.85 0.85)) (justify left)))
+(property "MPN" "0402CG220J500NT" (at 114.3000 144.7800 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "22pF 50V C0G 0402 MLCC" (at 114.3000 144.7800 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 51ffdf9f-f911-5a25-a9f0-863686c1ae72))
 (pin "2" (uuid 51e04949-ee71-5958-bd7b-35377d0e4f43))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_FF") (unit 1)))))
@@ -4283,6 +4773,8 @@
 (property "Value" "11k 1%" (at 106.2400 176.4100 0) (effects (font (size 0.85 0.85)) (justify left)))
 (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 104.1400 175.2600 0) (hide yes) (effects (font (size 0.85 0.85)) (justify left)))
 (property "LCSC" "C25950" (at 104.1400 175.2600 0) (hide yes) (effects (font (size 0.85 0.85)) (justify left)))
+(property "MPN" "0402WGF1102TCE" (at 104.1400 175.2600 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "11k 1% 0402 Resistor" (at 104.1400 175.2600 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid c97e819e-4b45-5b7d-a55c-91123e881a38))
 (pin "2" (uuid f06565bf-bb94-52e4-9fff-aa46cd7a2814))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "R_FB2") (unit 1)))))
@@ -4292,6 +4784,8 @@
 (property "Value" "22uF 16V" (at 124.0200 156.0900 0) (effects (font (size 0.82 0.82)) (justify left)))
 (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 121.9200 154.9400 0) (hide yes) (effects (font (size 0.82 0.82)) (justify left)))
 (property "LCSC" "C129302" (at 121.9200 154.9400 0) (hide yes) (effects (font (size 0.82 0.82)) (justify left)))
+(property "MPN" "0805X226M160NT" (at 121.9200 154.9400 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "22uF 16V X5R 0805 MLCC" (at 121.9200 154.9400 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 238b3e9e-c6ad-5024-96db-0a5ce78ba7e0))
 (pin "2" (uuid 4b4e560b-71e1-553a-8ed5-4ec93468f670))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_BUCK_OUT1") (unit 1)))))
@@ -4301,6 +4795,8 @@
 (property "Value" "22uF 16V" (at 136.7200 156.0900 0) (effects (font (size 0.82 0.82)) (justify left)))
 (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 134.6200 154.9400 0) (hide yes) (effects (font (size 0.82 0.82)) (justify left)))
 (property "LCSC" "C129302" (at 134.6200 154.9400 0) (hide yes) (effects (font (size 0.82 0.82)) (justify left)))
+(property "MPN" "0805X226M160NT" (at 134.6200 154.9400 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "22uF 16V X5R 0805 MLCC" (at 134.6200 154.9400 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 4d1c245b-1990-5fff-aece-00372cf7575a))
 (pin "2" (uuid d118c0aa-94ef-5f4f-96bb-bb794b58a299))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_BUCK_OUT2") (unit 1)))))
@@ -4310,6 +4806,8 @@
 (property "Value" "100nF 16V" (at 151.4000 167.3500 0) (effects (font (size 0.82 0.82)) (justify right)))
 (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 153.6700 154.9400 0) (hide yes) (effects (font (size 0.82 0.82)) (justify right)))
 (property "LCSC" "C1525" (at 153.6700 154.9400 0) (hide yes) (effects (font (size 0.82 0.82)) (justify right)))
+(property "MPN" "CL05B104KO5NNNC" (at 153.6700 154.9400 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "100nF 16V X7R 0402 MLCC" (at 153.6700 154.9400 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 917c7d11-5b96-5142-bd20-c2cfe9a36107))
 (pin "2" (uuid dacd3cbd-554a-506e-a7cd-7252e5b28382))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_BUCK_OUT3") (unit 1)))))
@@ -4321,6 +4819,8 @@
 (property "Value" "B5819WS" (at 40.6400 227.5400 0) (effects (font (size 0.9 0.9))))
 (property "Footprint" "Diode_SMD:D_SOD-323" (at 40.6400 224.7900 0) (hide yes) (effects (font (size 0.9 0.9))))
 (property "LCSC" "C64886" (at 40.6400 224.7900 0) (hide yes) (effects (font (size 0.9 0.9))))
+(property "MPN" "B5819WS" (at 40.6400 224.7900 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "Schottky Barrier Diode 40V 1A SOD-323" (at 40.6400 224.7900 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 52fa5d4a-794c-56fb-9432-e9f6dc7865b2))
 (pin "2" (uuid 8a6d750c-9397-575b-8971-bde8debac1b4))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "D1") (unit 1)))))
@@ -4330,6 +4830,8 @@
 (property "Value" "B5819WS" (at 40.6400 241.5100 0) (effects (font (size 0.9 0.9))))
 (property "Footprint" "Diode_SMD:D_SOD-323" (at 40.6400 238.7600 0) (hide yes) (effects (font (size 0.9 0.9))))
 (property "LCSC" "C64886" (at 40.6400 238.7600 0) (hide yes) (effects (font (size 0.9 0.9))))
+(property "MPN" "B5819WS" (at 40.6400 238.7600 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "Schottky Barrier Diode 40V 1A SOD-323" (at 40.6400 238.7600 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 96bee642-dcfb-5792-b7b1-ef16a09a0ac5))
 (pin "2" (uuid 74b2cd6f-7c92-5809-a6b8-06b0d3631c4b))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "D2") (unit 1)))))
@@ -4339,6 +4841,8 @@
 (property "Value" "SPX3819M5-L-3-3" (at 100.3300 219.4600 0) (effects (font (size 0.95 0.95))))
 (property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 100.3300 227.3300 0) (hide yes) (effects (font (size 0.95 0.95))))
 (property "LCSC" "C18536" (at 100.3300 227.3300 0) (hide yes) (effects (font (size 0.95 0.95))))
+(property "MPN" "SPX3819M5-L-3-3/TR" (at 100.3300 227.3300 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "500mA Low-Noise LDO 3.3V SOT-23-5" (at 100.3300 227.3300 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 66eade74-a29d-5c59-9602-98ec2c6f6d59))
 (pin "2" (uuid 2b86f9a3-2d85-5241-a181-39572985721a))
 (pin "3" (uuid 399f5657-cefe-590a-a827-dd8506a3ee3d))
@@ -4356,6 +4860,8 @@
 (property "Value" "10uF 16V" (at 73.2200 247.5300 0) (effects (font (size 0.88 0.88)) (justify left)))
 (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 71.1200 246.3800 0) (hide yes) (effects (font (size 0.88 0.88)) (justify left)))
 (property "LCSC" "C96446" (at 71.1200 246.3800 0) (hide yes) (effects (font (size 0.88 0.88)) (justify left)))
+(property "MPN" "CL10A106MA8NRNC" (at 71.1200 246.3800 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "10uF 16V X5R 0603 MLCC" (at 71.1200 246.3800 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 23d6b9cd-f047-5fd7-9289-2c0da947be72))
 (pin "2" (uuid 0889042b-235b-53bb-b2d9-6e809c4be15e))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_LDO_IN") (unit 1)))))
@@ -4365,6 +4871,8 @@
 (property "Value" "10nF 16V" (at 122.7500 247.5300 0) (effects (font (size 0.88 0.88)) (justify left)))
 (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 120.6500 246.3800 0) (hide yes) (effects (font (size 0.88 0.88)) (justify left)))
 (property "LCSC" "C15195" (at 120.6500 246.3800 0) (hide yes) (effects (font (size 0.88 0.88)) (justify left)))
+(property "MPN" "CL05B103KB5NNNC" (at 120.6500 246.3800 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "10nF 16V X7R 0402 MLCC" (at 120.6500 246.3800 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid a98d2d78-cd90-5c64-856e-dd87969b6254))
 (pin "2" (uuid d8b286ff-4be4-5162-bd40-6eb9964e11e4))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_BP") (unit 1)))))
@@ -4374,6 +4882,8 @@
 (property "Value" "10uF 16V" (at 140.5300 247.5300 0) (effects (font (size 0.85 0.85)) (justify left)))
 (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 138.4300 246.3800 0) (hide yes) (effects (font (size 0.85 0.85)) (justify left)))
 (property "LCSC" "C96446" (at 138.4300 246.3800 0) (hide yes) (effects (font (size 0.85 0.85)) (justify left)))
+(property "MPN" "CL10A106MA8NRNC" (at 138.4300 246.3800 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "10uF 16V X5R 0603 MLCC" (at 138.4300 246.3800 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 84749e30-9a87-53ff-82e5-b1546cea35e9))
 (pin "2" (uuid 9ef1963e-13a7-5288-b55b-24c16f587e85))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_LDO_OUT") (unit 1)))))
@@ -4390,6 +4900,8 @@
 (property "Value" "10uF 16V" (at 171.0100 55.7600 0) (effects (font (size 0.8 0.8)) (justify left)))
 (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 168.9100 54.6100 0) (hide yes) (effects (font (size 0.8 0.8)) (justify left)))
 (property "LCSC" "C96446" (at 168.9100 54.6100 0) (hide yes) (effects (font (size 0.8 0.8)) (justify left)))
+(property "MPN" "CL10A106MA8NRNC" (at 168.9100 54.6100 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "10uF 16V X5R 0603 MLCC" (at 168.9100 54.6100 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 1b014063-1b75-50aa-b253-d13b237dd3b1))
 (pin "2" (uuid 443795d4-484b-5afb-b83d-85e75ca9fad5))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_RF_VDD2") (unit 1)))))
@@ -4399,6 +4911,8 @@
 (property "Value" "100nF 16V" (at 186.2500 55.7600 0) (effects (font (size 0.8 0.8)) (justify left)))
 (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 184.1500 54.6100 0) (hide yes) (effects (font (size 0.8 0.8)) (justify left)))
 (property "LCSC" "C1525" (at 184.1500 54.6100 0) (hide yes) (effects (font (size 0.8 0.8)) (justify left)))
+(property "MPN" "CL05B104KO5NNNC" (at 184.1500 54.6100 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "100nF 16V X7R 0402 MLCC" (at 184.1500 54.6100 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid f4c05cec-4cc3-5362-870f-8d6105c02bee))
 (pin "2" (uuid 3efdeed2-a5d1-5de5-9180-67ed92a6a95f))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_RF_VDD1") (unit 1)))))
@@ -4408,6 +4922,8 @@
 (property "Value" "100nF 16V" (at 201.4900 55.7600 0) (effects (font (size 0.8 0.8)) (justify left)))
 (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 199.3900 54.6100 0) (hide yes) (effects (font (size 0.8 0.8)) (justify left)))
 (property "LCSC" "C1525" (at 199.3900 54.6100 0) (hide yes) (effects (font (size 0.8 0.8)) (justify left)))
+(property "MPN" "CL05B104KO5NNNC" (at 199.3900 54.6100 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "100nF 16V X7R 0402 MLCC" (at 199.3900 54.6100 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid c2b04ae1-f69c-5db7-a89f-40cec90673e0))
 (pin "2" (uuid 68859a43-4bde-55e6-86e1-08946f26bd27))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_RTC") (unit 1)))))
@@ -4417,6 +4933,8 @@
 (property "Value" "100nF 16V" (at 216.7300 55.7600 0) (effects (font (size 0.8 0.8)) (justify left)))
 (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 214.6300 54.6100 0) (hide yes) (effects (font (size 0.8 0.8)) (justify left)))
 (property "LCSC" "C1525" (at 214.6300 54.6100 0) (hide yes) (effects (font (size 0.8 0.8)) (justify left)))
+(property "MPN" "CL05B104KO5NNNC" (at 214.6300 54.6100 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "100nF 16V X7R 0402 MLCC" (at 214.6300 54.6100 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid c726a7fa-40e3-5afb-a482-519c227b8db4))
 (pin "2" (uuid 6e91780b-b357-54fc-9077-33345c559d90))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_CPU") (unit 1)))))
@@ -4426,6 +4944,8 @@
 (property "Value" "100nF 16V" (at 231.9700 55.7600 0) (effects (font (size 0.8 0.8)) (justify left)))
 (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 229.8700 54.6100 0) (hide yes) (effects (font (size 0.8 0.8)) (justify left)))
 (property "LCSC" "C1525" (at 229.8700 54.6100 0) (hide yes) (effects (font (size 0.8 0.8)) (justify left)))
+(property "MPN" "CL05B104KO5NNNC" (at 229.8700 54.6100 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "100nF 16V X7R 0402 MLCC" (at 229.8700 54.6100 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 14d456d8-a562-55f3-acf5-caef024e21da))
 (pin "2" (uuid 3aa7405d-99c7-5613-95cc-f011b922c715))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_VDDA1") (unit 1)))))
@@ -4435,6 +4955,8 @@
 (property "Value" "1uF 16V" (at 247.2100 55.7600 0) (effects (font (size 0.8 0.8)) (justify left)))
 (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 245.1100 54.6100 0) (hide yes) (effects (font (size 0.8 0.8)) (justify left)))
 (property "LCSC" "C52923" (at 245.1100 54.6100 0) (hide yes) (effects (font (size 0.8 0.8)) (justify left)))
+(property "MPN" "CL05A105KA5NQNC" (at 245.1100 54.6100 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "1uF 16V X5R 0402 MLCC" (at 245.1100 54.6100 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 77322611-fc1c-5b4d-bc9c-6d897dfe3602))
 (pin "2" (uuid 13f8b000-b93a-5287-9d21-8e4b20681cb3))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_VDDA2") (unit 1)))))
@@ -4444,6 +4966,8 @@
 (property "Value" "1uF 16V" (at 278.9600 55.7600 0) (effects (font (size 0.85 0.85)) (justify left)))
 (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 276.8600 54.6100 0) (hide yes) (effects (font (size 0.85 0.85)) (justify left)))
 (property "LCSC" "C52923" (at 276.8600 54.6100 0) (hide yes) (effects (font (size 0.85 0.85)) (justify left)))
+(property "MPN" "CL05A105KA5NQNC" (at 276.8600 54.6100 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "1uF 16V X5R 0402 MLCC" (at 276.8600 54.6100 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid b971a88f-fdad-5187-adb9-7f8f3a8318a2))
 (pin "2" (uuid d43888c1-a26c-5dda-8c02-5265e89f31dd))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_SPI") (unit 1)))))
@@ -4467,6 +4991,8 @@
 (property "Value" "ESP32-C3FH4" (at 209.5500 163.8300 0) (effects (font (size 1.0 1.0)) (justify left)))
 (property "Footprint" "machbuom:ESP32-C3FH4_QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm_ThermalVias_025mm" (at 229.8700 134.6200 0) (hide yes) (effects (font (size 1.0 1.0)) (justify left)))
 (property "LCSC" "C2858491" (at 229.8700 134.6200 0) (hide yes) (effects (font (size 1.0 1.0)) (justify left)))
+(property "MPN" "ESP32-C3FH4" (at 229.8700 134.6200 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "RISC-V 2.4GHz Wi-Fi/BLE MCU 4MB Flash QFN-32" (at 229.8700 134.6200 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 9af11f2b-7ba0-55e1-a7c7-d75378413d27))
 (pin "2" (uuid 24999dbb-bbdf-5a9b-8671-81dd37631983))
 (pin "3" (uuid 6409b215-c7fe-5cfa-8a33-e36be1c58e4c))
@@ -4513,6 +5039,8 @@
 (property "Value" "10k 1%" (at 196.4100 98.9400 0) (effects (font (size 0.82 0.82)) (justify left)))
 (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 194.3100 97.7900 0) (hide yes) (effects (font (size 0.82 0.82)) (justify left)))
 (property "LCSC" "C25744" (at 194.3100 97.7900 0) (hide yes) (effects (font (size 0.82 0.82)) (justify left)))
+(property "MPN" "0402WGF1002TCE" (at 194.3100 97.7900 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "10k 1% 0402 Resistor" (at 194.3100 97.7900 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 86a2845e-5ab9-5ecd-bcb4-a947377c31fa))
 (pin "2" (uuid 23662ae8-7f1b-5dfb-89b8-81e14a21618c))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "R6") (unit 1)))))
@@ -4523,6 +5051,8 @@
 (property "Value" "10k 1%" (at 184.9800 98.9400 0) (effects (font (size 0.82 0.82)) (justify left)))
 (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 182.8800 97.7900 0) (hide yes) (effects (font (size 0.82 0.82)) (justify left)))
 (property "LCSC" "C25744" (at 182.8800 97.7900 0) (hide yes) (effects (font (size 0.82 0.82)) (justify left)))
+(property "MPN" "0402WGF1002TCE" (at 182.8800 97.7900 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "10k 1% 0402 Resistor" (at 182.8800 97.7900 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 0a81c9c6-686c-57c4-b81f-39f14528185e))
 (pin "2" (uuid e1d86821-b85a-5ff8-9c63-1650609142eb))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "R4") (unit 1)))))
@@ -4533,6 +5063,8 @@
 (property "Value" "BOOT" (at 173.9900 124.6700 0) (effects (font (size 0.85 0.85))))
 (property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm" (at 173.9900 121.9200 0) (hide yes) (effects (font (size 0.85 0.85))))
 (property "LCSC" "" (at 173.9900 121.9200 0) (hide yes) (effects (font (size 0.85 0.85))))
+(property "MPN" "SolderJumper_2_Open" (at 173.9900 121.9200 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "Boot Mode Solder Jumper" (at 173.9900 121.9200 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 2b4a7465-7917-5be6-ba03-52cab7088a57))
 (pin "2" (uuid f5f0d444-2638-5897-ba80-c974ffbc5897))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "JP_BOOT") (unit 1)))))
@@ -4545,6 +5077,8 @@
 (property "Value" "10k 1%" (at 276.4200 98.9400 0) (effects (font (size 0.85 0.85)) (justify left)))
 (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 274.3200 97.7900 0) (hide yes) (effects (font (size 0.85 0.85)) (justify left)))
 (property "LCSC" "C25744" (at 274.3200 97.7900 0) (hide yes) (effects (font (size 0.85 0.85)) (justify left)))
+(property "MPN" "0402WGF1002TCE" (at 274.3200 97.7900 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "10k 1% 0402 Resistor" (at 274.3200 97.7900 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 98eaa106-8bed-54a4-bd1e-10d9837a326f))
 (pin "2" (uuid deffc677-4dbb-5b1b-b38a-a0f012dffb8c))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "R3") (unit 1)))))
@@ -4554,6 +5088,8 @@
 (property "Value" "1uF 16V" (at 272.2000 135.7500 0) (effects (font (size 0.82 0.82)) (justify right)))
 (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 274.3200 134.6200 0) (hide yes) (effects (font (size 0.82 0.82)) (justify right)))
 (property "LCSC" "C52923" (at 274.3200 134.6200 0) (hide yes) (effects (font (size 0.82 0.82)) (justify right)))
+(property "MPN" "CL05A105KA5NQNC" (at 274.3200 134.6200 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "1uF 16V X5R 0402 MLCC" (at 274.3200 134.6200 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid f125b7ba-df4c-5a5f-99a1-e446f119be1e))
 (pin "2" (uuid 4fc1f495-952b-51ff-858c-d51169f068c9))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C1") (unit 1)))))
@@ -4563,6 +5099,8 @@
 (property "Value" "RST" (at 285.7500 137.8000 0) (effects (font (size 0.85 0.85))))
 (property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm" (at 285.7500 134.6200 0) (hide yes) (effects (font (size 0.85 0.85))))
 (property "LCSC" "" (at 285.7500 134.6200 0) (hide yes) (effects (font (size 0.85 0.85))))
+(property "MPN" "SolderJumper_2_Open" (at 285.7500 134.6200 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "Reset Solder Jumper" (at 285.7500 134.6200 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 77ab97c1-4ef8-5298-ab20-9826b8fd5378))
 (pin "2" (uuid 23953f78-87b9-5e3b-8fb7-793357333afa))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "JP_RST") (unit 1)))))
@@ -4578,6 +5116,8 @@
 (property "Value" "24nH" (at 177.8000 235.1600 90) (effects (font (size 0.85 0.85))))
 (property "Footprint" "Inductor_SMD:L_0402_1005Metric" (at 177.8000 232.4100 0) (hide yes) (effects (font (size 0.85 0.85))))
 (property "LCSC" "C76808" (at 177.8000 232.4100 0) (hide yes) (effects (font (size 0.85 0.85))))
+(property "MPN" "SDCL1005C24NJTDF" (at 177.8000 232.4100 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "24nH 0402 High-Frequency Inductor" (at 177.8000 232.4100 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid d654a749-f99d-50cc-b49a-8bbd1ab44b0e))
 (pin "2" (uuid bcd82189-feb4-5584-90e8-0724ad03460f))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "L_XTAL") (unit 1)))))
@@ -4587,6 +5127,8 @@
 (property "Value" "40MHz 10ppm" (at 201.9300 227.3300 0) (effects (font (size 0.88 0.88))))
 (property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm" (at 201.9300 232.4100 0) (hide yes) (effects (font (size 0.88 0.88))))
 (property "LCSC" "C5380316" (at 201.9300 232.4100 0) (hide yes) (effects (font (size 0.88 0.88))))
+(property "MPN" "3225 40M 12PF 10PPM" (at 201.9300 232.4100 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "40MHz 12pF +-10ppm SMD3225 Crystal" (at 201.9300 232.4100 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 06f5a7e4-3ac6-5173-9fa3-4c441c27568d))
 (pin "2" (uuid c8e85606-e49b-531f-9072-07d7a2e3d90e))
 (pin "3" (uuid 6979b044-f03d-59ea-bdbc-26e4a3c13c07))
@@ -4595,18 +5137,22 @@
 (symbol (lib_id "Device:C") (at 189.2300 248.9200 0) (unit 1)
 (in_bom yes) (on_board yes) (dnp no) (uuid 09f60538-c1dd-5ce0-b622-d1d83457b963)
 (property "Reference" "C_XTAL1" (at 187.4000 247.8200 0) (effects (font (size 0.8 0.8)) (justify right)))
-(property "Value" "18pF C0G" (at 187.4000 250.0700 0) (effects (font (size 0.8 0.8)) (justify right)))
+(property "Value" "15pF C0G" (at 187.4000 250.0700 0) (effects (font (size 0.8 0.8)) (justify right)))
 (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 189.2300 248.9200 0) (hide yes) (effects (font (size 0.8 0.8)) (justify right)))
-(property "LCSC" "C1549" (at 189.2300 248.9200 0) (hide yes) (effects (font (size 0.8 0.8)) (justify right)))
+(property "LCSC" "C1548" (at 189.2300 248.9200 0) (hide yes) (effects (font (size 0.8 0.8)) (justify right)))
+(property "MPN" "0402CG150J500NT" (at 189.2300 248.9200 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "15pF 50V C0G 0402 MLCC" (at 189.2300 248.9200 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 42c56aff-f5e7-5c44-a19f-1def03a42bd2))
 (pin "2" (uuid aa49a2b8-60be-5f30-8617-957fc8ff3413))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_XTAL1") (unit 1)))))
 (symbol (lib_id "Device:C") (at 214.6300 248.9200 0) (unit 1)
 (in_bom yes) (on_board yes) (dnp no) (uuid 98d73db5-16ef-567f-bfad-d673dd52947a)
 (property "Reference" "C_XTAL2" (at 216.7300 247.8200 0) (effects (font (size 0.8 0.8)) (justify left)))
-(property "Value" "18pF C0G" (at 216.7300 250.0700 0) (effects (font (size 0.8 0.8)) (justify left)))
+(property "Value" "15pF C0G" (at 216.7300 250.0700 0) (effects (font (size 0.8 0.8)) (justify left)))
 (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 214.6300 248.9200 0) (hide yes) (effects (font (size 0.8 0.8)) (justify left)))
-(property "LCSC" "C1549" (at 214.6300 248.9200 0) (hide yes) (effects (font (size 0.8 0.8)) (justify left)))
+(property "LCSC" "C1548" (at 214.6300 248.9200 0) (hide yes) (effects (font (size 0.8 0.8)) (justify left)))
+(property "MPN" "0402CG150J500NT" (at 214.6300 248.9200 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "15pF 50V C0G 0402 MLCC" (at 214.6300 248.9200 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid ec94ff68-bc47-53a6-b629-32d73f73cdce))
 (pin "2" (uuid 26df67fd-cace-500a-bddb-23bc7137b474))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_XTAL2") (unit 1)))))
@@ -4619,6 +5165,8 @@
 (property "Value" "1.2pF C0G DNP" (at 240.3000 250.0700 0) (effects (font (size 0.78 0.78)) (justify right)))
 (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 243.8400 248.9200 0) (hide yes) (effects (font (size 0.78 0.78)) (justify right)))
 (property "LCSC" "C1574" (at 243.8400 248.9200 0) (hide yes) (effects (font (size 0.78 0.78)) (justify right)))
+(property "MPN" "0402CG1R2C500NT" (at 243.8400 248.9200 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "1.2pF 50V C0G 0402 MLCC (DNP)" (at 243.8400 248.9200 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid c1da5299-75c5-5725-b350-73a1510208b6))
 (pin "2" (uuid b7cebe16-00a8-5617-9716-bd0fee0d1e7b))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_RF1") (unit 1)))))
@@ -4628,6 +5176,8 @@
 (property "Value" "2.4nH" (at 257.8100 235.8000 90) (effects (font (size 0.85 0.85))))
 (property "Footprint" "Inductor_SMD:L_0402_1005Metric" (at 257.8100 232.4100 0) (hide yes) (effects (font (size 0.85 0.85))))
 (property "LCSC" "C26443" (at 257.8100 232.4100 0) (hide yes) (effects (font (size 0.85 0.85))))
+(property "MPN" "SDCL1005C2N4STDF" (at 257.8100 232.4100 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "2.4nH 0402 High-Frequency RF Inductor" (at 257.8100 232.4100 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 33eb9413-db9e-53e7-a252-06a3d5258461))
 (pin "2" (uuid 7c588c9e-f9a8-56c9-9d33-30d0610ff9bb))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "L_RF") (unit 1)))))
@@ -4637,6 +5187,8 @@
 (property "Value" "1.2pF C0G DNP" (at 275.3000 250.0700 0) (effects (font (size 0.78 0.78)) (justify left)))
 (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 271.7800 248.9200 0) (hide yes) (effects (font (size 0.78 0.78)) (justify left)))
 (property "LCSC" "C1574" (at 271.7800 248.9200 0) (hide yes) (effects (font (size 0.78 0.78)) (justify left)))
+(property "MPN" "0402CG1R2C500NT" (at 271.7800 248.9200 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "1.2pF 50V C0G 0402 MLCC (DNP)" (at 271.7800 248.9200 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 1f3f9890-75f6-5f1e-9352-ada270cf6e7f))
 (pin "2" (uuid 2400bebe-b885-5431-a937-a8b2689241d7))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_RF2") (unit 1)))))
@@ -4647,6 +5199,8 @@
 (property "Value" "2450AT18A100E" (at 287.0200 219.7100 0) (effects (font (size 0.85 0.85))))
 (property "Footprint" "RF_Antenna:Johanson_2450AT18x100" (at 287.0200 229.8700 0) (hide yes) (effects (font (size 0.85 0.85))))
 (property "LCSC" "C101431" (at 287.0200 229.8700 0) (hide yes) (effects (font (size 0.85 0.85))))
+(property "MPN" "2450AT18A100E" (at 287.0200 229.8700 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "Johanson 2.4GHz Ceramic Chip Antenna" (at 287.0200 229.8700 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 0b1e5e8a-ab4f-5a38-9907-6b4f61029f5e))
 (pin "2" (uuid 0a43f51c-b8e9-5c7f-ba2a-69209c756ab7))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "ANT1") (unit 1)))))
@@ -4661,6 +5215,8 @@
 (property "Value" "SRV_L S V G" (at 342.9000 50.8000 0) (effects (font (size 0.85 0.85))))
 (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" (at 342.9000 57.1500 0) (hide yes) (effects (font (size 0.85 0.85))))
 (property "LCSC" "" (at 342.9000 57.1500 0) (hide yes) (effects (font (size 0.85 0.85))))
+(property "MPN" "PinHeader_1x03_P2.54mm" (at 342.9000 57.1500 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "Left Servo 3-Pin Vertical Header" (at 342.9000 57.1500 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 67fd84d8-7c54-5ea2-9da9-772918082369))
 (pin "2" (uuid fb62fcab-5b43-521f-83f5-e7edcb455af0))
 (pin "3" (uuid cb01a188-0450-509c-9a1c-f477a2c0b32d))
@@ -4674,6 +5230,8 @@
 (property "Value" "SRV_R S V G" (at 393.7000 50.8000 0) (effects (font (size 0.85 0.85))))
 (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" (at 393.7000 57.1500 0) (hide yes) (effects (font (size 0.85 0.85))))
 (property "LCSC" "" (at 393.7000 57.1500 0) (hide yes) (effects (font (size 0.85 0.85))))
+(property "MPN" "PinHeader_1x03_P2.54mm" (at 393.7000 57.1500 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "Right Servo 3-Pin Vertical Header" (at 393.7000 57.1500 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid a0ef9bc9-0228-5cd2-9202-4682fb6e4dea))
 (pin "2" (uuid 28063965-37ca-58f9-b933-ed3b160ac821))
 (pin "3" (uuid 3f8d225d-23a3-5c75-86c0-e8a73cdde944))
@@ -4689,6 +5247,8 @@
 (property "Value" "RX T G V" (at 373.3800 113.0300 0) (effects (font (size 0.88 0.88))))
 (property "Footprint" "machbuom:WirePad_1x3_P2.00mm_SMD" (at 373.3800 119.3800 0) (hide yes) (effects (font (size 0.88 0.88))))
 (property "LCSC" "" (at 373.3800 119.3800 0) (hide yes) (effects (font (size 0.88 0.88))))
+(property "MPN" "WirePad_1x3_P2.00mm" (at 373.3800 119.3800 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "ELRS/SBUS Receiver Solder Pad (T / G / V)" (at 373.3800 119.3800 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid a53c819d-1c19-5655-95c3-80e63ea2b069))
 (pin "2" (uuid 7edb5372-1369-5e2a-bfb9-0910293597b4))
 (pin "3" (uuid e034213c-6b90-52e3-a696-8029250f7dd6))
@@ -4703,6 +5263,8 @@
 (property "Value" "LED + D -" (at 387.3500 181.6100 0) (effects (font (size 0.88 0.88))))
 (property "Footprint" "machbuom:WirePad_1x3_P1.50mm_SMD" (at 387.3500 187.9600 0) (hide yes) (effects (font (size 0.88 0.88))))
 (property "LCSC" "" (at 387.3500 187.9600 0) (hide yes) (effects (font (size 0.88 0.88))))
+(property "MPN" "WirePad_1x3_P1.50mm" (at 387.3500 187.9600 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "Dual-Mode Wing LED Solder Pad (+ / D / -)" (at 387.3500 187.9600 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 8b764a31-f453-5015-b37c-7731bfa55cae))
 (pin "2" (uuid f1991ed0-a344-5d3b-9f88-13a4a5f06440))
 (pin "3" (uuid 14f88d23-79e4-58b5-98c0-4a4a9adfe77b))
@@ -4713,6 +5275,8 @@
 (property "Value" "SM4007PL 1A" (at 337.8200 175.4700 0) (effects (font (size 0.88 0.88))))
 (property "Footprint" "Diode_SMD:D_SOD-123" (at 337.8200 172.7200 0) (hide yes) (effects (font (size 0.88 0.88))))
 (property "LCSC" "C64898" (at 337.8200 172.7200 0) (hide yes) (effects (font (size 0.88 0.88))))
+(property "MPN" "SM4007PL" (at 337.8200 172.7200 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "Standard Rectifier Diode 1000V 1A SOD-123" (at 337.8200 172.7200 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid ea3167a4-d3c1-5dc5-a441-50612d88c8ec))
 (pin "2" (uuid efd5be6e-f453-53d3-9e83-4f0bc79b9ca2))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "D3") (unit 1)))))
@@ -4722,6 +5286,8 @@
 (property "Value" "330R 1%" (at 337.8200 190.7100 90) (effects (font (size 0.88 0.88))))
 (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 337.8200 187.9600 0) (hide yes) (effects (font (size 0.88 0.88))))
 (property "LCSC" "C25104" (at 337.8200 187.9600 0) (hide yes) (effects (font (size 0.88 0.88))))
+(property "MPN" "0402WGF3300TCE" (at 337.8200 187.9600 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "330R 1% 0402 Resistor" (at 337.8200 187.9600 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid b1f01a42-7def-51b1-9645-0c01061504d6))
 (pin "2" (uuid e889af90-839a-5b57-ac5f-f6d733ce7475))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "R5") (unit 1)))))
@@ -4731,6 +5297,8 @@
 (property "Value" "AO3400A" (at 363.2200 210.8200 0) (effects (font (size 0.88 0.88)) (justify left)))
 (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 358.1400 210.8200 0) (hide yes) (effects (font (size 0.88 0.88)) (justify left)))
 (property "LCSC" "C20917" (at 358.1400 210.8200 0) (hide yes) (effects (font (size 0.88 0.88)) (justify left)))
+(property "MPN" "AO3400A" (at 358.1400 210.8200 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "30V 5.7A N-Channel MOSFET SOT-23" (at 358.1400 210.8200 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid 509e7193-daf4-59c8-8f80-afc3a9908ed4))
 (pin "2" (uuid 5c39645e-bfeb-5026-8488-51242a5452a2))
 (pin "3" (uuid f543c7e2-adb4-5c9b-8bda-16310ef36609))
@@ -4741,6 +5309,8 @@
 (property "Value" "100k 1%" (at 334.8000 222.1300 0) (effects (font (size 0.82 0.82)) (justify left)))
 (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 332.7400 220.9800 0) (hide yes) (effects (font (size 0.82 0.82)) (justify left)))
 (property "LCSC" "C25741" (at 332.7400 220.9800 0) (hide yes) (effects (font (size 0.82 0.82)) (justify left)))
+(property "MPN" "0402WGF1003TCE" (at 332.7400 220.9800 0) (hide yes) (effects (font (size 0.8 0.8))))
+(property "Description" "100k 1% 0402 Resistor" (at 332.7400 220.9800 0) (hide yes) (effects (font (size 0.8 0.8))))
 (pin "1" (uuid eed62759-ad8e-54ec-a8b3-c05ae625af89))
 (pin "2" (uuid 7d4774fb-eb49-5da9-aab7-88124c1eab0e))
 (instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "R_LED_PD") (unit 1)))))
@@ -5130,4 +5700,51 @@
 (label "LED_NEG" (at 370.8400 190.5000 0) (effects (font (size 0.82 0.82)) (justify bottom)) (uuid e93318ae-ef34-53a4-acda-8ed2ac2f9884))
 (label "LED_SW" (at 313.6900 210.8200 0) (effects (font (size 0.88 0.88)) (justify left bottom)) (uuid 07a81c79-9b15-5e83-9a54-c407d126452e))
 (label "GND" (at 346.7100 232.4100 0) (effects (font (size 0.82 0.82)) (justify right bottom)) (uuid 670936ba-7906-5da1-bfd5-9183a4742034))
+
+(symbol (lib_id "Power_Protection:USBLC6-2SC6") (at 134.6200 86.3600 0) (unit 1)
+(in_bom yes) (on_board yes) (dnp no) (uuid a17e2c80-5f44-4d91-9b23-81f6c4a01e01)
+(property "Reference" "U_ESD" (at 138.1200 82.1600 0) (effects (font (size 0.82 0.82)) (justify left)))
+(property "Value" "USBLC6-2SC6" (at 138.1200 83.9600 0) (effects (font (size 0.82 0.82)) (justify left)))
+(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 134.6200 86.3600 0) (hide yes) (effects (font (size 0.82 0.82)) (justify left)))
+(property "LCSC" "C7519" (at 134.6200 86.3600 0) (hide yes) (effects (font (size 0.82 0.82)) (justify left)))
+(property "MPN" "USBLC6-2SC6" (at 134.6200 86.3600 0) (hide yes) (effects (font (size 0.82 0.82))))
+(property "Description" "Low-capacitance USB 2.0 ESD TVS Diode Array SOT-23-6" (at 134.6200 86.3600 0) (hide yes) (effects (font (size 0.82 0.82))))
+(pin "1" (uuid d9446c83-7514-5306-a6ae-979d64c87e97))
+(pin "2" (uuid 82caa3c7-9aae-5b11-9a8b-3d1ee2e6e11a))
+(pin "3" (uuid c2489293-1a2d-5a59-adad-9f2222240444))
+(pin "4" (uuid b136501e-b97a-529f-9500-a2d7fbd9514c))
+(pin "5" (uuid 618a5a7f-548b-5d6f-a416-fd6c7cb67b5d))
+(pin "6" (uuid 12de7d1b-a0b1-5d8f-b9d4-f7a18f9b5092))
+(instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "U_ESD") (unit 1)))))
+
+(wire (pts (xy 129.5400 86.3600) (xy 127.0000 86.3600)) (stroke (width 0) (type default)) (uuid 99c044a8-8bd9-5bc7-b339-e3e3f783b741))
+(label "USB_DP" (at 127.0000 86.3600 0) (effects (font (size 0.85 0.85)) (justify right bottom)) (uuid 5ffba31f-7cf3-58b6-ae20-73ae608ea8a2))
+(wire (pts (xy 129.5400 88.9000) (xy 127.0000 88.9000)) (stroke (width 0) (type default)) (uuid c3320cad-5ed2-5c5e-ad61-f54f3b7823ac))
+(label "USB_DM" (at 127.0000 88.9000 0) (effects (font (size 0.85 0.85)) (justify right bottom)) (uuid 2dae244b-6918-575b-bc6b-287a8f467470))
+(wire (pts (xy 139.7000 86.3600) (xy 142.2400 86.3600)) (stroke (width 0) (type default)) (uuid a0e69fa7-efd3-56db-a2e2-c9058272bdb4))
+(label "USB_DP" (at 142.2400 86.3600 0) (effects (font (size 0.85 0.85)) (justify left bottom)) (uuid 19efe577-9f44-53f1-b884-f85c820ad2f8))
+(wire (pts (xy 139.7000 88.9000) (xy 142.2400 88.9000)) (stroke (width 0) (type default)) (uuid 8cb74d12-88a9-5169-9ef0-317b22700656))
+(label "USB_DM" (at 142.2400 88.9000 0) (effects (font (size 0.85 0.85)) (justify left bottom)) (uuid e71c68b9-74a1-57ac-a340-a9f2d1670406))
+(wire (pts (xy 134.6200 81.2800) (xy 134.6200 78.7400)) (stroke (width 0) (type default)) (uuid 6f23da12-2c46-5cd8-a9db-e123a9085230))
+(label "USB_VBUS" (at 134.6200 78.7400 0) (effects (font (size 0.85 0.85)) (justify bottom)) (uuid b7c2ebd7-6882-54a7-8719-9209fee3bb7a))
+(wire (pts (xy 134.6200 93.9800) (xy 134.6200 96.5200)) (stroke (width 0) (type default)) (uuid 36adec4e-7024-52ac-895a-22388d8728df))
+(label "GND" (at 134.6200 96.5200 0) (effects (font (size 0.82 0.82)) (justify bottom)) (uuid 372fae31-e9e4-57ca-a6e7-2938de375439))
+
+(symbol (lib_id "Device:C") (at 149.8600 54.6100 0) (unit 1)
+(in_bom yes) (on_board yes) (dnp no) (uuid b28f3d91-6055-4e02-8c34-9207d5b12f02)
+(property "Reference" "C_VBUS" (at 151.8600 53.5100 0) (effects (font (size 0.82 0.82)) (justify left)))
+(property "Value" "1uF 16V" (at 151.8600 55.7100 0) (effects (font (size 0.82 0.82)) (justify left)))
+(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 149.8600 54.6100 0) (hide yes) (effects (font (size 0.82 0.82)) (justify left)))
+(property "LCSC" "C52923" (at 149.8600 54.6100 0) (hide yes) (effects (font (size 0.82 0.82)) (justify left)))
+(property "MPN" "CL05A105KA5NQNC" (at 149.8600 54.6100 0) (hide yes) (effects (font (size 0.82 0.82))))
+(property "Description" "1uF 16V X5R 0402 VBUS Decoupling Capacitor" (at 149.8600 54.6100 0) (hide yes) (effects (font (size 0.82 0.82))))
+(pin "1" (uuid 19827ea9-4edd-5314-bf53-31682b1bddc0))
+(pin "2" (uuid b0f74065-750d-5d9b-b41f-9ad15624df77))
+(instances (project "machbuom" (path "/4d3fb62d-469e-576f-b12b-68e6ab0c1e21" (reference "C_VBUS") (unit 1)))))
+
+(wire (pts (xy 149.8600 50.8000) (xy 149.8600 46.9900)) (stroke (width 0) (type default)) (uuid ae3995b3-f5a2-55de-a562-83876e9bbc2c))
+(label "USB_VBUS" (at 149.8600 46.9900 0) (effects (font (size 0.85 0.85)) (justify bottom)) (uuid 0744f36a-8706-5e4c-8554-0b9a3c9467fe))
+(wire (pts (xy 149.8600 58.4200) (xy 149.8600 62.2300)) (stroke (width 0) (type default)) (uuid 15a45bcf-1995-594b-81d2-9d73b39940e3))
+(label "GND" (at 149.8600 62.2300 0) (effects (font (size 0.82 0.82)) (justify bottom)) (uuid 837ae2eb-ebd3-5f7c-877a-f55bc85d6b5f))
+
 (embedded_fonts no))

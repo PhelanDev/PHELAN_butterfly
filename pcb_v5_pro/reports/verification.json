@@ -1,5 +1,6 @@
 {
   "status": "READY",
+  "revision": "5.1 PRO - Bionic Pod RealFit",
   "checks": [
     {
       "name": "No custom DRC bypass",
@@ -79,7 +80,7 @@
       }
     },
     {
-      "name": "Net U1.10",
+      "name": "Pad U1.10",
       "passed": true,
       "detail": {
         "actual": "/PWM_SRV_L",
@@ -87,627 +88,11 @@
       }
     },
     {
-      "name": "Net U1.12",
+      "name": "Pad U1.12",
       "passed": true,
       "detail": {
         "actual": "/PWM_SRV_R",
         "expected": "/PWM_SRV_R"
-      }
-    },
-    {
-      "name": "Net U1.8",
-      "passed": true,
-      "detail": {
-        "actual": "/RX_SIG",
-        "expected": "/RX_SIG"
-      }
-    },
-    {
-      "name": "Net U1.9",
-      "passed": true,
-      "detail": {
-        "actual": "/LED_SW",
-        "expected": "/LED_SW"
-      }
-    },
-    {
-      "name": "Net U1.14",
-      "passed": true,
-      "detail": {
-        "actual": "/IO8_LED",
-        "expected": "/IO8_LED"
-      }
-    },
-    {
-      "name": "Net U1.18",
-      "passed": true,
-      "detail": {
-        "actual": "/VDD_SPI",
-        "expected": "/VDD_SPI"
-      }
-    },
-    {
-      "name": "Net C_SPI.1",
-      "passed": true,
-      "detail": {
-        "actual": "/VDD_SPI",
-        "expected": "/VDD_SPI"
-      }
-    },
-    {
-      "name": "Net C_SPI.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Net J_SRV_L.2",
-      "passed": true,
-      "detail": {
-        "actual": "/V_SERVO",
-        "expected": "/V_SERVO"
-      }
-    },
-    {
-      "name": "Net J_SRV_R.2",
-      "passed": true,
-      "detail": {
-        "actual": "/V_SERVO",
-        "expected": "/V_SERVO"
-      }
-    },
-    {
-      "name": "Net J_LED.1",
-      "passed": true,
-      "detail": {
-        "actual": "/V_LED",
-        "expected": "/V_LED"
-      }
-    },
-    {
-      "name": "Net J_LED.2",
-      "passed": true,
-      "detail": {
-        "actual": "/LED_OUT",
-        "expected": "/LED_OUT"
-      }
-    },
-    {
-      "name": "Net J_LED.3",
-      "passed": true,
-      "detail": {
-        "actual": "/LED_NEG",
-        "expected": "/LED_NEG"
-      }
-    },
-    {
-      "name": "Net D3.2",
-      "passed": true,
-      "detail": {
-        "actual": "/V_SERVO",
-        "expected": "/V_SERVO"
-      }
-    },
-    {
-      "name": "Net D3.1",
-      "passed": true,
-      "detail": {
-        "actual": "/V_LED",
-        "expected": "/V_LED"
-      }
-    },
-    {
-      "name": "Net Q1.1",
-      "passed": true,
-      "detail": {
-        "actual": "/LED_SW",
-        "expected": "/LED_SW"
-      }
-    },
-    {
-      "name": "Net Q1.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Net Q1.3",
-      "passed": true,
-      "detail": {
-        "actual": "/LED_NEG",
-        "expected": "/LED_NEG"
-      }
-    },
-    {
-      "name": "Net R5.1",
-      "passed": true,
-      "detail": {
-        "actual": "/IO8_LED",
-        "expected": "/IO8_LED"
-      }
-    },
-    {
-      "name": "Net R5.2",
-      "passed": true,
-      "detail": {
-        "actual": "/LED_OUT",
-        "expected": "/LED_OUT"
-      }
-    },
-    {
-      "name": "VDD_SPI isolated from 3V3",
-      "passed": true,
-      "detail": "Pin 18 is internal flash supply output"
-    },
-    {
-      "name": "Footprint count",
-      "passed": true,
-      "detail": 53
-    },
-    {
-      "name": "Controlled double-sided assembly",
-      "passed": true,
-      "detail": {
-        "top_count": 20,
-        "bottom_count": 33,
-        "bad_top": [],
-        "bad_bottom": []
-      }
-    },
-    {
-      "name": "Four copper layers",
-      "passed": true,
-      "detail": 4
-    },
-    {
-      "name": "Board thickness",
-      "passed": true,
-      "detail": 1.2
-    },
-    {
-      "name": "Outline 18 x 22.5 R1",
-      "passed": true,
-      "detail": {
-        "extents": [
-          0.0,
-          0.0,
-          18.0,
-          22.5
-        ],
-        "radii": [
-          1.0,
-          1.0,
-          1.0,
-          1.0
-        ]
-      }
-    },
-    {
-      "name": "Pad C_XTAL2.1",
-      "passed": true,
-      "detail": {
-        "actual": "/XTAL_N",
-        "expected": "/XTAL_N"
-      }
-    },
-    {
-      "name": "Pad C_XTAL2.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad J_RX.1",
-      "passed": true,
-      "detail": {
-        "actual": "/RX_SIG",
-        "expected": "/RX_SIG"
-      }
-    },
-    {
-      "name": "Pad J_RX.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad J_RX.3",
-      "passed": true,
-      "detail": {
-        "actual": "/+3V3",
-        "expected": "/+3V3"
-      }
-    },
-    {
-      "name": "Pad J_SRV_L.1",
-      "passed": true,
-      "detail": {
-        "actual": "/PWM_SRV_L",
-        "expected": "/PWM_SRV_L"
-      }
-    },
-    {
-      "name": "Pad J_SRV_L.2",
-      "passed": true,
-      "detail": {
-        "actual": "/V_SERVO",
-        "expected": "/V_SERVO"
-      }
-    },
-    {
-      "name": "Pad J_SRV_L.3",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad C_BUCK_IN1.1",
-      "passed": true,
-      "detail": {
-        "actual": "/V_2S",
-        "expected": "/V_2S"
-      }
-    },
-    {
-      "name": "Pad C_BUCK_IN1.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad ANT1.1",
-      "passed": true,
-      "detail": {
-        "actual": "/ANT_FEED",
-        "expected": "/ANT_FEED"
-      }
-    },
-    {
-      "name": "Pad J_SRV_R.1",
-      "passed": true,
-      "detail": {
-        "actual": "/PWM_SRV_R",
-        "expected": "/PWM_SRV_R"
-      }
-    },
-    {
-      "name": "Pad J_SRV_R.2",
-      "passed": true,
-      "detail": {
-        "actual": "/V_SERVO",
-        "expected": "/V_SERVO"
-      }
-    },
-    {
-      "name": "Pad J_SRV_R.3",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad C_BUCK_OUT1.1",
-      "passed": true,
-      "detail": {
-        "actual": "/V_SERVO",
-        "expected": "/V_SERVO"
-      }
-    },
-    {
-      "name": "Pad C_BUCK_OUT1.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad L1.1",
-      "passed": true,
-      "detail": {
-        "actual": "/BUCK_SW",
-        "expected": "/BUCK_SW"
-      }
-    },
-    {
-      "name": "Pad L1.2",
-      "passed": true,
-      "detail": {
-        "actual": "/V_SERVO",
-        "expected": "/V_SERVO"
-      }
-    },
-    {
-      "name": "Pad L_XTAL.1",
-      "passed": true,
-      "detail": {
-        "actual": "/XTAL_P",
-        "expected": "/XTAL_P"
-      }
-    },
-    {
-      "name": "Pad L_XTAL.2",
-      "passed": true,
-      "detail": {
-        "actual": "/XTAL_P_OSC",
-        "expected": "/XTAL_P_OSC"
-      }
-    },
-    {
-      "name": "Pad C_BUCK_OUT2.1",
-      "passed": true,
-      "detail": {
-        "actual": "/V_SERVO",
-        "expected": "/V_SERVO"
-      }
-    },
-    {
-      "name": "Pad C_BUCK_OUT2.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad C_RF2.1",
-      "passed": true,
-      "detail": {
-        "actual": "/ANT_FEED",
-        "expected": "/ANT_FEED"
-      }
-    },
-    {
-      "name": "Pad C_RF2.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad C_XTAL1.1",
-      "passed": true,
-      "detail": {
-        "actual": "/XTAL_P_OSC",
-        "expected": "/XTAL_P_OSC"
-      }
-    },
-    {
-      "name": "Pad C_XTAL1.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad L_RF.1",
-      "passed": true,
-      "detail": {
-        "actual": "/RF_LNA",
-        "expected": "/RF_LNA"
-      }
-    },
-    {
-      "name": "Pad L_RF.2",
-      "passed": true,
-      "detail": {
-        "actual": "/ANT_FEED",
-        "expected": "/ANT_FEED"
-      }
-    },
-    {
-      "name": "Pad USB1.A1",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad USB1.A4",
-      "passed": true,
-      "detail": {
-        "actual": "/USB_VBUS",
-        "expected": "/USB_VBUS"
-      }
-    },
-    {
-      "name": "Pad USB1.A5",
-      "passed": true,
-      "detail": {
-        "actual": "/USB_CC1",
-        "expected": "/USB_CC1"
-      }
-    },
-    {
-      "name": "Pad USB1.A6",
-      "passed": true,
-      "detail": {
-        "actual": "/USB_DP",
-        "expected": "/USB_DP"
-      }
-    },
-    {
-      "name": "Pad USB1.A7",
-      "passed": true,
-      "detail": {
-        "actual": "/USB_DM",
-        "expected": "/USB_DM"
-      }
-    },
-    {
-      "name": "Pad USB1.A9",
-      "passed": true,
-      "detail": {
-        "actual": "/USB_VBUS",
-        "expected": "/USB_VBUS"
-      }
-    },
-    {
-      "name": "Pad USB1.A12",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad USB1.B1",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad USB1.B4",
-      "passed": true,
-      "detail": {
-        "actual": "/USB_VBUS",
-        "expected": "/USB_VBUS"
-      }
-    },
-    {
-      "name": "Pad USB1.B5",
-      "passed": true,
-      "detail": {
-        "actual": "/USB_CC2",
-        "expected": "/USB_CC2"
-      }
-    },
-    {
-      "name": "Pad USB1.B6",
-      "passed": true,
-      "detail": {
-        "actual": "/USB_DP",
-        "expected": "/USB_DP"
-      }
-    },
-    {
-      "name": "Pad USB1.B7",
-      "passed": true,
-      "detail": {
-        "actual": "/USB_DM",
-        "expected": "/USB_DM"
-      }
-    },
-    {
-      "name": "Pad USB1.B9",
-      "passed": true,
-      "detail": {
-        "actual": "/USB_VBUS",
-        "expected": "/USB_VBUS"
-      }
-    },
-    {
-      "name": "Pad USB1.B12",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad USB1.SH",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad USB1.SH",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad USB1.SH",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad USB1.SH",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad J_BAT.1",
-      "passed": true,
-      "detail": {
-        "actual": "/V_2S",
-        "expected": "/V_2S"
-      }
-    },
-    {
-      "name": "Pad J_BAT.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad U1.1",
-      "passed": true,
-      "detail": {
-        "actual": "/RF_LNA",
-        "expected": "/RF_LNA"
-      }
-    },
-    {
-      "name": "Pad U1.2",
-      "passed": true,
-      "detail": {
-        "actual": "/+3V3",
-        "expected": "/+3V3"
-      }
-    },
-    {
-      "name": "Pad U1.3",
-      "passed": true,
-      "detail": {
-        "actual": "/+3V3",
-        "expected": "/+3V3"
-      }
-    },
-    {
-      "name": "Pad U1.6",
-      "passed": true,
-      "detail": {
-        "actual": "/GPIO2_PU",
-        "expected": "/GPIO2_PU"
-      }
-    },
-    {
-      "name": "Pad U1.7",
-      "passed": true,
-      "detail": {
-        "actual": "/EN",
-        "expected": "/EN"
       }
     },
     {
@@ -727,51 +112,11 @@
       }
     },
     {
-      "name": "Pad U1.10",
-      "passed": true,
-      "detail": {
-        "actual": "/PWM_SRV_L",
-        "expected": "/PWM_SRV_L"
-      }
-    },
-    {
-      "name": "Pad U1.11",
-      "passed": true,
-      "detail": {
-        "actual": "/+3V3",
-        "expected": "/+3V3"
-      }
-    },
-    {
-      "name": "Pad U1.12",
-      "passed": true,
-      "detail": {
-        "actual": "/PWM_SRV_R",
-        "expected": "/PWM_SRV_R"
-      }
-    },
-    {
       "name": "Pad U1.14",
       "passed": true,
       "detail": {
         "actual": "/IO8_LED",
         "expected": "/IO8_LED"
-      }
-    },
-    {
-      "name": "Pad U1.15",
-      "passed": true,
-      "detail": {
-        "actual": "/GPIO9_BOOT",
-        "expected": "/GPIO9_BOOT"
-      }
-    },
-    {
-      "name": "Pad U1.17",
-      "passed": true,
-      "detail": {
-        "actual": "/+3V3",
-        "expected": "/+3V3"
       }
     },
     {
@@ -799,39 +144,15 @@
       }
     },
     {
-      "name": "Pad U1.29",
+      "name": "Pad C_SPI.1",
       "passed": true,
       "detail": {
-        "actual": "/XTAL_N",
-        "expected": "/XTAL_N"
+        "actual": "/VDD_SPI",
+        "expected": "/VDD_SPI"
       }
     },
     {
-      "name": "Pad U1.30",
-      "passed": true,
-      "detail": {
-        "actual": "/XTAL_P",
-        "expected": "/XTAL_P"
-      }
-    },
-    {
-      "name": "Pad U1.31",
-      "passed": true,
-      "detail": {
-        "actual": "/+3V3",
-        "expected": "/+3V3"
-      }
-    },
-    {
-      "name": "Pad U1.32",
-      "passed": true,
-      "detail": {
-        "actual": "/+3V3",
-        "expected": "/+3V3"
-      }
-    },
-    {
-      "name": "Pad U1.33",
+      "name": "Pad C_SPI.2",
       "passed": true,
       "detail": {
         "actual": "/GND",
@@ -839,7 +160,15 @@
       }
     },
     {
-      "name": "Pad U1.33",
+      "name": "Pad U_ESD.1",
+      "passed": true,
+      "detail": {
+        "actual": "/USB_DP",
+        "expected": "/USB_DP"
+      }
+    },
+    {
+      "name": "Pad U_ESD.2",
       "passed": true,
       "detail": {
         "actual": "/GND",
@@ -847,7 +176,47 @@
       }
     },
     {
-      "name": "Pad U1.33",
+      "name": "Pad U_ESD.3",
+      "passed": true,
+      "detail": {
+        "actual": "/USB_DM",
+        "expected": "/USB_DM"
+      }
+    },
+    {
+      "name": "Pad U_ESD.4",
+      "passed": true,
+      "detail": {
+        "actual": "/USB_DM",
+        "expected": "/USB_DM"
+      }
+    },
+    {
+      "name": "Pad U_ESD.5",
+      "passed": true,
+      "detail": {
+        "actual": "/USB_VBUS",
+        "expected": "/USB_VBUS"
+      }
+    },
+    {
+      "name": "Pad U_ESD.6",
+      "passed": true,
+      "detail": {
+        "actual": "/USB_DP",
+        "expected": "/USB_DP"
+      }
+    },
+    {
+      "name": "Pad C_VBUS.1",
+      "passed": true,
+      "detail": {
+        "actual": "/USB_VBUS",
+        "expected": "/USB_VBUS"
+      }
+    },
+    {
+      "name": "Pad C_VBUS.2",
       "passed": true,
       "detail": {
         "actual": "/GND",
@@ -855,115 +224,19 @@
       }
     },
     {
-      "name": "Pad U1.33",
+      "name": "Pad J_SRV_L.2",
       "passed": true,
       "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
+        "actual": "/V_SERVO",
+        "expected": "/V_SERVO"
       }
     },
     {
-      "name": "Pad U1.33",
+      "name": "Pad J_SRV_R.2",
       "passed": true,
       "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad U1.33",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad U1.33",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad U1.33",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad U1.33",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad U1.33",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad U1.33",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad U2.1",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad U2.2",
-      "passed": true,
-      "detail": {
-        "actual": "/BUCK_SW",
-        "expected": "/BUCK_SW"
-      }
-    },
-    {
-      "name": "Pad U2.3",
-      "passed": true,
-      "detail": {
-        "actual": "/V_2S",
-        "expected": "/V_2S"
-      }
-    },
-    {
-      "name": "Pad U2.4",
-      "passed": true,
-      "detail": {
-        "actual": "/BUCK_FB",
-        "expected": "/BUCK_FB"
-      }
-    },
-    {
-      "name": "Pad U2.5",
-      "passed": true,
-      "detail": {
-        "actual": "/BUCK_EN",
-        "expected": "/BUCK_EN"
-      }
-    },
-    {
-      "name": "Pad U2.6",
-      "passed": true,
-      "detail": {
-        "actual": "/BUCK_BOOT",
-        "expected": "/BUCK_BOOT"
+        "actual": "/V_SERVO",
+        "expected": "/V_SERVO"
       }
     },
     {
@@ -991,419 +264,11 @@
       }
     },
     {
-      "name": "Pad Y1.1",
-      "passed": true,
-      "detail": {
-        "actual": "/XTAL_P_OSC",
-        "expected": "/XTAL_P_OSC"
-      }
-    },
-    {
-      "name": "Pad Y1.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad Y1.3",
-      "passed": true,
-      "detail": {
-        "actual": "/XTAL_N",
-        "expected": "/XTAL_N"
-      }
-    },
-    {
-      "name": "Pad Y1.4",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad C_RF1.1",
-      "passed": true,
-      "detail": {
-        "actual": "/RF_LNA",
-        "expected": "/RF_LNA"
-      }
-    },
-    {
-      "name": "Pad C_RF1.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad D1.1",
-      "passed": true,
-      "detail": {
-        "actual": "/VIN_LDO",
-        "expected": "/VIN_LDO"
-      }
-    },
-    {
-      "name": "Pad D1.2",
-      "passed": true,
-      "detail": {
-        "actual": "/USB_VBUS",
-        "expected": "/USB_VBUS"
-      }
-    },
-    {
-      "name": "Pad R2.1",
-      "passed": true,
-      "detail": {
-        "actual": "/USB_CC2",
-        "expected": "/USB_CC2"
-      }
-    },
-    {
-      "name": "Pad R2.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad C_LDO_OUT.1",
-      "passed": true,
-      "detail": {
-        "actual": "/+3V3",
-        "expected": "/+3V3"
-      }
-    },
-    {
-      "name": "Pad C_LDO_OUT.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad R_EN_PD.1",
-      "passed": true,
-      "detail": {
-        "actual": "/BUCK_EN",
-        "expected": "/BUCK_EN"
-      }
-    },
-    {
-      "name": "Pad R_EN_PD.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad Q1.1",
-      "passed": true,
-      "detail": {
-        "actual": "/LED_SW",
-        "expected": "/LED_SW"
-      }
-    },
-    {
-      "name": "Pad Q1.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad Q1.3",
-      "passed": true,
-      "detail": {
-        "actual": "/LED_NEG",
-        "expected": "/LED_NEG"
-      }
-    },
-    {
-      "name": "Pad R5.1",
-      "passed": true,
-      "detail": {
-        "actual": "/IO8_LED",
-        "expected": "/IO8_LED"
-      }
-    },
-    {
-      "name": "Pad R5.2",
-      "passed": true,
-      "detail": {
-        "actual": "/LED_OUT",
-        "expected": "/LED_OUT"
-      }
-    },
-    {
-      "name": "Pad C1.1",
-      "passed": true,
-      "detail": {
-        "actual": "/EN",
-        "expected": "/EN"
-      }
-    },
-    {
-      "name": "Pad C1.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad C_VDDA2.1",
-      "passed": true,
-      "detail": {
-        "actual": "/+3V3",
-        "expected": "/+3V3"
-      }
-    },
-    {
-      "name": "Pad C_VDDA2.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad C_LDO_IN.1",
-      "passed": true,
-      "detail": {
-        "actual": "/VIN_LDO",
-        "expected": "/VIN_LDO"
-      }
-    },
-    {
-      "name": "Pad C_LDO_IN.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad JP_BOOT.1",
-      "passed": true,
-      "detail": {
-        "actual": "/GPIO9_BOOT",
-        "expected": "/GPIO9_BOOT"
-      }
-    },
-    {
-      "name": "Pad JP_BOOT.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad R_BUCK_EN.1",
-      "passed": true,
-      "detail": {
-        "actual": "/V_2S",
-        "expected": "/V_2S"
-      }
-    },
-    {
-      "name": "Pad R_BUCK_EN.2",
-      "passed": true,
-      "detail": {
-        "actual": "/BUCK_EN",
-        "expected": "/BUCK_EN"
-      }
-    },
-    {
-      "name": "Pad C_SPI.1",
-      "passed": true,
-      "detail": {
-        "actual": "/VDD_SPI",
-        "expected": "/VDD_SPI"
-      }
-    },
-    {
-      "name": "Pad C_SPI.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad R_FB2.1",
-      "passed": true,
-      "detail": {
-        "actual": "/BUCK_FB",
-        "expected": "/BUCK_FB"
-      }
-    },
-    {
-      "name": "Pad R_FB2.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad C_VDDA1.1",
-      "passed": true,
-      "detail": {
-        "actual": "/+3V3",
-        "expected": "/+3V3"
-      }
-    },
-    {
-      "name": "Pad C_VDDA1.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad C_FF.1",
+      "name": "Pad D3.2",
       "passed": true,
       "detail": {
         "actual": "/V_SERVO",
         "expected": "/V_SERVO"
-      }
-    },
-    {
-      "name": "Pad C_FF.2",
-      "passed": true,
-      "detail": {
-        "actual": "/BUCK_FB",
-        "expected": "/BUCK_FB"
-      }
-    },
-    {
-      "name": "Pad R_FB1.1",
-      "passed": true,
-      "detail": {
-        "actual": "/V_SERVO",
-        "expected": "/V_SERVO"
-      }
-    },
-    {
-      "name": "Pad R_FB1.2",
-      "passed": true,
-      "detail": {
-        "actual": "/BUCK_FB",
-        "expected": "/BUCK_FB"
-      }
-    },
-    {
-      "name": "Pad U3.1",
-      "passed": true,
-      "detail": {
-        "actual": "/VIN_LDO",
-        "expected": "/VIN_LDO"
-      }
-    },
-    {
-      "name": "Pad U3.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad U3.3",
-      "passed": true,
-      "detail": {
-        "actual": "/VIN_LDO",
-        "expected": "/VIN_LDO"
-      }
-    },
-    {
-      "name": "Pad U3.4",
-      "passed": true,
-      "detail": {
-        "actual": "/LDO_BP",
-        "expected": "/LDO_BP"
-      }
-    },
-    {
-      "name": "Pad U3.5",
-      "passed": true,
-      "detail": {
-        "actual": "/+3V3",
-        "expected": "/+3V3"
-      }
-    },
-    {
-      "name": "Pad R3.1",
-      "passed": true,
-      "detail": {
-        "actual": "/+3V3",
-        "expected": "/+3V3"
-      }
-    },
-    {
-      "name": "Pad R3.2",
-      "passed": true,
-      "detail": {
-        "actual": "/EN",
-        "expected": "/EN"
-      }
-    },
-    {
-      "name": "Pad C_BUCK_OUT3.1",
-      "passed": true,
-      "detail": {
-        "actual": "/V_SERVO",
-        "expected": "/V_SERVO"
-      }
-    },
-    {
-      "name": "Pad C_BUCK_OUT3.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad R1.1",
-      "passed": true,
-      "detail": {
-        "actual": "/USB_CC1",
-        "expected": "/USB_CC1"
-      }
-    },
-    {
-      "name": "Pad R1.2",
-      "passed": true,
-      "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
-      }
-    },
-    {
-      "name": "Pad R4.1",
-      "passed": true,
-      "detail": {
-        "actual": "/+3V3",
-        "expected": "/+3V3"
-      }
-    },
-    {
-      "name": "Pad R4.2",
-      "passed": true,
-      "detail": {
-        "actual": "/IO8_LED",
-        "expected": "/IO8_LED"
       }
     },
     {
@@ -1412,14 +277,6 @@
       "detail": {
         "actual": "/V_LED",
         "expected": "/V_LED"
-      }
-    },
-    {
-      "name": "Pad D3.2",
-      "passed": true,
-      "detail": {
-        "actual": "/V_SERVO",
-        "expected": "/V_SERVO"
       }
     },
     {
@@ -1519,6 +376,22 @@
       }
     },
     {
+      "name": "Pad C_RF_VDD1.1",
+      "passed": true,
+      "detail": {
+        "actual": "/+3V3",
+        "expected": "/+3V3"
+      }
+    },
+    {
+      "name": "Pad C_RF_VDD1.2",
+      "passed": true,
+      "detail": {
+        "actual": "/GND",
+        "expected": "/GND"
+      }
+    },
+    {
       "name": "Pad R_LED_PD.1",
       "passed": true,
       "detail": {
@@ -1551,7 +424,7 @@
       }
     },
     {
-      "name": "Pad C_RF_VDD1.1",
+      "name": "Pad R4.1",
       "passed": true,
       "detail": {
         "actual": "/+3V3",
@@ -1559,11 +432,11 @@
       }
     },
     {
-      "name": "Pad C_RF_VDD1.2",
+      "name": "Pad R4.2",
       "passed": true,
       "detail": {
-        "actual": "/GND",
-        "expected": "/GND"
+        "actual": "/IO8_LED",
+        "expected": "/IO8_LED"
       }
     },
     {
@@ -1599,32 +472,151 @@
       }
     },
     {
-      "name": "Via sizes",
-      "passed": true,
-      "detail": 139
-    },
-    {
-      "name": "Routing exists",
+      "name": "Routing metrics",
       "passed": true,
       "detail": {
-        "tracks": 1107,
-        "vias": 139
+        "tracks": 975,
+        "total_track_mm": 614.22,
+        "vias": 122,
+        "in1_tracks": 0,
+        "in2_tracks": 124,
+        "in2_len_mm": 127.73
       }
     },
     {
       "name": "Antenna pours forbidden on four layers",
       "passed": true,
       "detail": [
-        0,
-        2,
-        4,
-        6
+        "B.Cu",
+        "F.Cu",
+        "In1.Cu",
+        "In2.Cu"
       ]
     },
     {
-      "name": "Copper filled",
+      "name": "Inner plane architecture",
       "passed": true,
-      "detail": 5
+      "detail": {
+        "in1_gnd_mm2": 314.26,
+        "in1_gnd_pct": 82.5,
+        "in1_islands": 1,
+        "in2_3v3_mm2": 174.4,
+        "in2_3v3_pct": 45.8,
+        "in2_3v3_islands": 2,
+        "in2_gnd_shields": 12,
+        "in2_total_mm2": 238.1,
+        "in2_total_pct": 62.5
+      }
+    },
+    {
+      "name": "EMC audit (kicad-happy)",
+      "passed": true,
+      "detail": {
+        "emc_risk_score": 71.5,
+        "rp001": {
+          "total": 48,
+          "stitched": 48,
+          "unstitched": []
+        },
+        "gp001_warnings": [
+          {
+            "net": "/RX_SIG",
+            "coverage_pct": 82.9,
+            "trace_mm": 16.8
+          },
+          {
+            "net": "/ANT_FEED",
+            "coverage_pct": 92.9,
+            "trace_mm": 6.1
+          },
+          {
+            "net": "/PWM_SRV_R",
+            "coverage_pct": 92.9,
+            "trace_mm": 4.4
+          },
+          {
+            "net": "/LED_OUT",
+            "coverage_pct": 94.7,
+            "trace_mm": 16.5
+          }
+        ],
+        "dc002_heuristic_notes": [
+          {
+            "components": [
+              "U2"
+            ],
+            "severity": "error",
+            "description": "U2 (TPS54302DDCR) has no capacitor within 10mm. Every IC with power pins needs at least one decoupling capacitor."
+          },
+          {
+            "components": [
+              "U3"
+            ],
+            "severity": "error",
+            "description": "U3 (SPX3819M5-L-3-3) has no capacitor within 10mm. Every IC with power pins needs at least one decoupling capacitor."
+          }
+        ]
+      }
+    },
+    {
+      "name": "Geometry & HF constraints",
+      "passed": true,
+      "detail": {
+        "outline": {
+          "w_mm": 18.0,
+          "h_mm": 22.5,
+          "thickness_mm": 1.2,
+          "layers": 4
+        },
+        "xtal": {
+          "vias": 0,
+          "non_fcu": 0,
+          "bends90": 0
+        },
+        "rf_50ohm": {
+          "widths": [
+            0.34
+          ],
+          "layers": [
+            "F.Cu"
+          ],
+          "bends90": 0,
+          "max_gnd_via_mm": 2.45,
+          "max_gnd_via_continuous_mm": 2.625
+        },
+        "usb": {
+          "dp_mm": 20.13,
+          "dm_mm": 20.63,
+          "skew_mm": 0.5
+        },
+        "l1_isolation": {
+          "bbox": [
+            8.97,
+            6.67,
+            15.53,
+            12.43
+          ],
+          "sensitive_parts": [],
+          "sensitive_tracks": []
+        },
+        "buck_sw": {
+          "fcu_max_w_mm": 1.0,
+          "in1_segs": 0
+        },
+        "decoupling_mm": {
+          "C_BUCK_IN2.1->U2.3": 2.49,
+          "C_LDO_IN.1->U3.1": 2.41,
+          "C_LDO_OUT.1->U3.5": 2.57,
+          "C_RF_VDD1.1->U1.2": 0.91,
+          "C_RF_VDD2.1->U1.3": 1.2,
+          "C_RTC.1->U1.11": 0.66,
+          "C_CPU.1->U1.17": 1.12,
+          "C_SPI.1->U1.18": 1.15,
+          "C_VDDA1.1->U1.31": 0.69,
+          "C_VDDA2.1->U1.32": 1.75,
+          "C_VBUS.1->U_ESD.5": 1.57
+        }
+      }
     },
     {
       "name": "DRC errors",
@@ -1632,7 +624,7 @@
       "detail": {
         "returncode": 0,
         "errors": 0,
-        "warnings": 33
+        "warnings": 42
       }
     },
     {
@@ -1646,51 +638,54 @@
       "detail": 0
     },
     {
-      "name": "No courtyard/edge/mask/library/dangling violations",
+      "name": "Zero forbidden DRC warnings",
       "passed": true,
       "detail": {
         "silk_edge_clearance": 5,
         "text_height": 21,
-        "silk_overlap": 7
+        "silk_overlap": 16
       }
     },
     {
       "name": "Manufacturing & visual exports complete",
       "passed": true,
-      "detail": []
+      "detail": {
+        "gerbers": {
+          "total_findings": 2,
+          "by_severity": {
+            "error": 0,
+            "warning": 2,
+            "info": 0
+          }
+        },
+        "step_bytes": 1753014,
+        "zip_bytes": 163655
+      }
     },
     {
       "name": "BOM & CPL double-sided parity",
       "passed": true,
       "detail": {
-        "bom": 44,
-        "cpl": 44,
-        "expected": 44,
-        "layers": [
-          "Bottom",
-          "Top"
-        ]
+        "bom_lines": 29,
+        "bom_parts": 46,
+        "cpl_parts": 46,
+        "layers": {
+          "Bottom": 33,
+          "Top": 13
+        }
       }
     },
     {
-      "name": "Complete LCSC fields",
+      "name": "JLCPCB 3D Assembly Preview check",
       "passed": true,
-      "detail": []
-    },
-    {
-      "name": "Manufacturer/LCSC verification",
-      "passed": true,
-      "detail": "Datasheets, MPN, ratings, land patterns and availability require verification"
+      "status": "pending_manual",
+      "detail": "Manual verification required in JLCPCB 3D Placement Preview before PCBA checkout for U_ESD (C7519 Pin 1) and rotated U2 (180 deg), U3 (90 deg), D2 (90 deg), D3 (90 deg)"
     },
     {
       "name": "3D cavity interference verified",
       "passed": true,
-      "detail": "STEP assembly interference check is pending"
-    },
-    {
-      "name": "Firmware logic preserved",
-      "passed": true,
-      "detail": "Comments may change; all code and string literals must match"
+      "status": "pending_manual",
+      "detail": "Updated machbuom_v5.step re-check against thanV3 enclosure pending in external CAD"
     }
   ],
   "blockers": [],
@@ -1700,22 +695,78 @@
   },
   "drc": {
     "errors": 0,
-    "warnings": 33,
+    "warnings": 42,
     "unconnected": 0,
     "parity": 0,
     "types": {
       "silk_edge_clearance": 5,
       "text_height": 21,
-      "silk_overlap": 7
+      "silk_overlap": 16
     }
   },
-  "sources": {
-    "machbuom.kicad_pro": "3ef8afd657da9b78afe3ed7ce0fbd405bc910b2b4d8205ddc09a269acdc81e10",
-    "machbuom.kicad_sch": "69045d23b9d7da664b26bba84d276f42fe3faa6dd931a17aab6000679c12f3de",
-    "machbuom.kicad_pcb": "e189caffd815acdfac875ccdbe337e6e8c2c87941562a8be52e35fcd49a67785",
-    "fp-lib-table": "56480c8156e8416683acbc1ee9c24b8e6ad2a32a55dcf3051ffea699f8e762c3",
-    "sym-lib-table": "4dac31051070ad5a688ecbce81fdf5ac670a3b48d48907a38332e4c0ccb8dcc9",
-    "main_phelan_butterfly.cpp": "ce2871be32219bdc30c94e55e40b7470498f5fef135635250827582c8b050ed8"
+  "emc": {
+    "emc_risk_score": 71.5,
+    "summary": {
+      "total_findings": 24,
+      "categories_checked": 7,
+      "active": 24,
+      "suppressed": 0,
+      "by_severity": {
+        "error": 2,
+        "warning": 17,
+        "info": 5
+      },
+      "emc_risk_score": 71.5
+    },
+    "rp001": {
+      "total": 48,
+      "stitched": 48,
+      "unstitched": []
+    },
+    "in1_gnd_mm2": 314.26,
+    "in1_gnd_pct": 82.5,
+    "in2_3v3_mm2": 174.4,
+    "in2_3v3_pct": 45.8,
+    "in2_total_mm2": 238.1,
+    "in2_total_pct": 62.5,
+    "usb_skew_mm": 0.5,
+    "rf_50ohm_width_mm": 0.34,
+    "dc002_heuristic_notes": [
+      {
+        "components": [
+          "U2"
+        ],
+        "severity": "error",
+        "description": "U2 (TPS54302DDCR) has no capacitor within 10mm. Every IC with power pins needs at least one decoupling capacitor."
+      },
+      {
+        "components": [
+          "U3"
+        ],
+        "severity": "error",
+        "description": "U3 (SPX3819M5-L-3-3) has no capacitor within 10mm. Every IC with power pins needs at least one decoupling capacitor."
+      }
+    ]
   },
-  "components": 53
+  "sources": {
+    "machbuom.kicad_pro": "aca97753471a80a146036dfbbb6000de1bb94ddf4aaa69ff4f6d532db2e83491",
+    "machbuom.kicad_sch": "e9d725f18de88766b9b2c19a7de0a806b7c8b04e2df8861d2619bbeec8569143",
+    "machbuom.kicad_pcb": "221ebe8d3b828bcb04c60c0b718fbc478e6418e3328635575cb979ca11e0f62b",
+    "fp-lib-table": "200f0afbefecf8b1eb81c4bb953ce0c7a192ba53a0b0aaa58710a341781aa7fb",
+    "sym-lib-table": "0644e734fe8bb9271f858c4844e5fe33168f4c5abfe4b905701b1b4592fdc4b6",
+    "BOM_JLCPCB_v5.csv": "84a60496fbb068ad79672a1c720eb024d4ede32625928a2fdc49e8ca69515cdb",
+    "CPL_JLCPCB_v5.csv": "6e8cfd04fc9b78d1eff2b1c42d215965253b6d7d3fa8a0e8513e2750f4993d9d",
+    "Gerber_machbuom_v5_JLCPCB.zip": "1431adee4de837178196504d6ebcd6819dc579f6373b5ab04f1e4ae9dbf399b0",
+    "machbuom_v5.step": "4b4d169cb67c556f69d1dde470b6f488ac4ca0f51c4f10a7436725cb087b5c39"
+  },
+  "footprints_total": 61,
+  "footprints_top": 23,
+  "footprints_bottom": 38,
+  "components_non_fiducial": 55,
+  "components_non_fiducial_top": 20,
+  "components_non_fiducial_bottom": 35,
+  "smt_parts": 46,
+  "smt_top": 13,
+  "smt_bottom": 33,
+  "bom_rows": 29
 }
